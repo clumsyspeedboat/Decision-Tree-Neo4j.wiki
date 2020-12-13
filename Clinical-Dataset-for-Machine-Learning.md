@@ -49,3 +49,18 @@ We have found a dataset on Kaggle which seems to fulfil a lot of the criteria. I
 
 ### About the dataset (description, download and primary view)
 [Heart Failure Prediction Dataset](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data)
+
+### Acknowledgement
+```
+Citation
+Davide Chicco, Giuseppe Jurman: Machine learning can predict survival of patients with heart failure from serum creatinine and ejection fraction alone. BMC Medical Informatics and Decision Making 20, 16 (2020). (link)
+
+License
+CC BY 4.0
+
+Splash icon
+Icon by Freepik, available on Flaticon.
+
+Splash banner
+Wallpaper by jcomp, available on Freepik.
+```
