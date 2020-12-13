@@ -1,4 +1,4 @@
-![](https://ibb.co/dcqFgR3)
+![Decision Tree Example](https://ibb.co/dcqFgR3)
 
 # Definition of Decision Tree and Tree Structure
 Tree-like model is an abstract data type that stores elements hierarchically.
