@@ -24,7 +24,7 @@ Path, Depth, Level and Height:
 
 A Decision Tree is the most powerful and popular tool for classification, prediction and decision making. It uses a tree-like model, where each internal node denotes a test on an attribute, each branch represent an outcome of the test and each leaf node (terminal node) holds a class label
 
-_source: "Decision Tree", GeeksforGeeks, https://www.geeksforgeeks.org/decision-tree/
+_source: "Decision Tree", GeeksforGeeks, https://www.geeksforgeeks.org/decision-tree/_
 
 # Decision Tree in Machine Learning
 2 important steps to create a Decision Tree models are:
@@ -42,4 +42,4 @@ _source: "Decision Tree", GeeksforGeeks, https://www.geeksforgeeks.org/decision-
 * pruning compresses part of the tree from strict and rigid decision boundaries into ones that are more smooth and generalise better, effectively reducing the tree complexity.The complexity of a decision tree is defined as the number of splits in the tree.
 * A simple yet highly effective pruning method is to go through each node in the tree and evaluate the effect of removing it on the cost function.
 
-_source: "A Guide to Decision Trees for Machine Learning and Data Science", George Seif, https://towardsdatascience.com/a-guide-to-decision-trees-for-machine-learning-and-data-science-fe2607241956
+_source: "A Guide to Decision Trees for Machine Learning and Data Science", George Seif, https://towardsdatascience.com/a-guide-to-decision-trees-for-machine-learning-and-data-science-fe2607241956_
