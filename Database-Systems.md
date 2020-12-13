@@ -15,4 +15,12 @@ Non-SQL/Not Only SQL is a type of database that is used for storing a wide range
 * Key-value Storage: A simplest type of database storage where every single item is stored as a key(or attribute name) holding its value, together.
 * Document-oriented Databases: Data is stored as JSON-like documents. Its advantage is that it helps developers in storing data by using the same document-model format as used in the application code.
 * Graph Databases: They are used for storing vast amounts of data in a graph-like structure. Social networking websites most commonly use graph databases.
-* Wide-column stores: It is similar to the data represented in relational databases. Instead of storing data is rows they are stored in large columns together.
+* Wide-column stores: It is similar to the data represented in relational databases. Instead of storing data in rows, they are stored in large columns together.
+ # Performance Issues in Traditional RDBMS:[2][Jamie Liu. A review of graph databases. 2020.](https://dzone.com/articles/a-review-of-graph-databases)
+A relational database does work well if data is in codify paper forms and tabular structures. Although, if we want to model the ad hoc relationships, the RDBMS is poor at handling this.
+_“The relational data model becomes a burden with a very large number of join tables, with sparsely populated rows where there are billions of different
+tables across databases. With the growth of such a dataset and the increased number of JOIN operations needed, the performance of existing RDBMS are no
+longer a fit for these business requirements. Dealing with recursive queries will perform badly due to the computational and space complexity of recursively joining tables and will also cause redundancy.”_
+It has to be highly taken into consideration that_ “the graph databases do not necessarily provide good performance in comparison to the relational
+databases. While graph databases offer an intuitive representation of data, relational databases offer better results when set operations are needed.”_
+
