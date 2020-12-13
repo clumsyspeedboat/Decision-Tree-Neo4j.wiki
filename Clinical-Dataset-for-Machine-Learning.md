@@ -39,5 +39,5 @@ _source: "Kaggle", Wikipedia, https://en.wikipedia.org/wiki/Kaggle_
 ## Our preliminary dataset prerequisites:
 * Clinical diagnosis (patient data, pathogenic diagnosis data)
 * Versatile variables (different types of values in each column)
-* >100 instances (rows)
-* Interpretable classification column
+* At least a 100 meaningful instances (rows)
+* Interpretable classification class variable
