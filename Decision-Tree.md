@@ -31,4 +31,15 @@ _source: "Decision Tree", GeeksforGeeks, https://www.geeksforgeeks.org/decision-
 * **Induction** is where we actually build the tree i.e set all of the hierarchical decision boundaries based on our data. Because of the nature of training decision trees they can be prone to major overfitting.
 * **Pruning** is the process of removing the unnecessary structure from a decision tree, effectively reducing the complexity to combat overfitting with the added bonus of making it even easier to interpret.
 
+**Induction**:
+1. Start with the training dataset, which should have some feature variables and classification or regression output.
+2. Determine the "best feature" in the dataset to split the data on.
+3. Split the data into subsets that contain the possible values for this best feature.
+4. Recursively generate new tree nodes by using the subset of data created from above. Keep splitting until reaching a point where obtained optimized. 
 
+**Pruning**:
+* Tree pruning is a technique that leverages this splitting redundancy to remove i.e prune the unnecessary splits in our tree. 
+* pruning compresses part of the tree from strict and rigid decision boundaries into ones that are more smooth and generalise better, effectively reducing the tree complexity.The complexity of a decision tree is defined as the number of splits in the tree.
+* A simple yet highly effective pruning method is to go through each node in the tree and evaluate the effect of removing it on the cost function.
+
+_source: "A Guide to Decision Trees for Machine Learning and Data Science", George Seif, https://towardsdatascience.com/a-guide-to-decision-trees-for-machine-learning-and-data-science-fe2607241956
