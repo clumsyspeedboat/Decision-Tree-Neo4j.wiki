@@ -9,7 +9,7 @@
 * [Clinical Datasets for ML Algorithms](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Clinical-Dataset-for-Machine-Learning)
 
 ## Survey of Java Codes for Decision Tree Algorithms
-* [Decision Tree](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree)
+* [Decision Tree](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree)
 * [Tree Structure in Java](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree)
 * [Decision Tree in JAVA]()
 
