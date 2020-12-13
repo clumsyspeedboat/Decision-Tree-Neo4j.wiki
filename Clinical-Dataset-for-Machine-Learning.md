@@ -8,4 +8,18 @@ Even though such data is not generally available to outsiders for open research,
 *  [Stanford Center for Clinical Informatics](http://med.stanford.edu/researchit.html)
 
 ## Patient Disease Registries
-For widespread chronic conditions such as cancer, diabetes, heart disease, asthma, Alzheimer's disease etc, digital entries are sometimes kept to study a narrow prospect of the condition
+For widespread chronic conditions such as cancer, diabetes, heart disease, asthma, Alzheimer's disease etc, digital entries are sometimes kept to study a narrow prospect of the condition. They contain critical information in regard to the patient management system.
+* [Global Alzheimer's Association Interactive Network (GAAIN)](http://www.gaain.org/)
+* [National Cardiovascular Data Registry (NCDR)](https://cvquality.acc.org/NCDR-Home)
+
+## Health Surveys
+To have a proper assessment of the public health infrastructure of a population, surveys are often conducted by national health institutes & other associated departments. Non-Governmental Organizations and Private as well as Organizations conduct surveys on certain population groups of interest & can make data accessible for research purpose
+* [National Center for Health Statistics](https://www.cdc.gov/nchs/index.htm)
+
+## Clinical Trials & Clinical Research Datasets
+Clinical research data may be available through national or discipline-specific organizations.  Right to access is likely restricted but available through proper channels.
+Proprietary research data may also be available through individual agreements with private companies.
+* [YODA - YALE OPEN DATA ACCESS](https://yoda.yale.edu/)
+
+
+ 
