@@ -22,3 +22,15 @@ Proprietary research data may also be available through individual agreements wi
 * [YODA - YALE OPEN DATA ACCESS](https://yoda.yale.edu/)
 
 _source: "Data Resources in Health Science", Health Sciences Library, https://guides.lib.uw.edu/hsl/data/findclin_
+
+## Kaggle 
+Kaggle, a subsidiary of Google LLC, is an online community of data scientists and machine learning practitioners. Kaggle allows users to find and publish data sets, explore and build models in a web-based data-science environment, work with other data scientists and machine learning engineers, and enter competitions to solve data science challenges.
+
+### Kaggle's services
+* Machine learning competitions: this was Kaggle's first product. Companies post problems and machine learners compete to build the best algorithm.
+* Kaggle Kernels: a cloud-based workbench for data science and machine learning. Allows data scientists to share code and analysis in Python and R. Over 150K "kernels" (code snippets) have been shared on Kaggle covering everything from sentiment analysis to object detection.
+* Public datasets platform: community members share datasets with each other. Has datasets on everything from bone x-rays to results from boxing bouts.
+* Kaggle Learn: for short-form AI education.
+* Jobs board: employers post machine learning and AI jobs.
+
+_source: "Kaggle", Wikipedia, https://en.wikipedia.org/wiki/Kaggle_
