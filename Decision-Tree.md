@@ -1,4 +1,4 @@
-![Decision Tree Example](https://i.ibb.co/qnfK5v4/image-2020-12-13-152252.png)
+![hunts (1)](https://user-images.githubusercontent.com/57228346/99192673-5de65d80-2774-11eb-949c-57e8d3db31dc.png)
 # Definition of Decision Tree and Tree Structure
 Tree-like model is an abstract data type that stores elements hierarchically.
 
@@ -43,3 +43,11 @@ _source: "Decision Tree", GeeksforGeeks, https://www.geeksforgeeks.org/decision-
 * A simple yet highly effective pruning method is to go through each node in the tree and evaluate the effect of removing it on the cost function.
 
 _source: "A Guide to Decision Trees for Machine Learning and Data Science", George Seif, https://towardsdatascience.com/a-guide-to-decision-trees-for-machine-learning-and-data-science-fe2607241956_
+
+## Types
+![Decision Tree](https://user-images.githubusercontent.com/57228346/102016310-8dcb5580-3d60-11eb-8bd2-5aa944b6e61f.png)
+
+**A Brief Demonstration**: https://miro.medium.com/max/875/0*cant-HQdfMju-GxG
+
+* _source: Diego Lopez Yse, "The Complete Guide to Decision Trees", towards data science, https://towardsdatascience.com/the-complete-guide-to-decision-trees-28a4e3c7be14_
+* _Diagrams made at https://www.diagrams.net/_
