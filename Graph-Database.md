@@ -1,9 +1,9 @@
 Graphs have been used for quite a long time to model different types of domains. With advancements in a large number of systems, the importance of graph-like data is very high in Biological, social and other networks. In biological networks, graphs are used to model genetic regulations. In a social network scenario, graphs are used to model relationships between users. Hence the graph database can be
 defined as follows:[4][Wikipedia. Graph database.](https://en.wikipedia.org/wiki/Graph_database)
 
-`“Graph database is a database that uses graph structures for semantic queries with Nodes(represent entities or instances such as people, businesses, accounts, or any other item to be tracked. They are roughly the equivalent of a record, relation, or row in a relational database, or a document in a documentstore database), Edges(also termed as graphs or relationships, are the lines that connect nodes to other nodes; representing the relationship between them), and properties(are information associated to node) to represent and store data.”` [2]
+`“Graph database is a database that uses graph structures for semantic queries with Nodes(represent entities or instances such as people, businesses, accounts, or any other item to be tracked. They are roughly the equivalent of a record, relation, or row in a relational database, or a document in a document store database), Edges(also termed as graphs or relationships, are the lines that connect nodes to other nodes; representing the relationship between them), and properties(are information associated to node) to represent and store data.”`
 ## Types of Graph Databases
-**Few notable Graph databases are:** [3]
+**Few notable Graph databases are** [3][Technical matters. Graph databases explained. 2019](https://www.ionos.com/digitalguide/hosting/technical-matters/graph-database/)
 
 * Neo4j: Neo4j is the most popular graph database and is conceived as an open-source model.
 * Amazon Neptune: This graph database can be used with the public cloud for Amazon Web Services and was released in 2018 as a high-performance database.
