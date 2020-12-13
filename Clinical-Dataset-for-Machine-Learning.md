@@ -21,5 +21,4 @@ Clinical research data may be available through national or discipline-specific 
 Proprietary research data may also be available through individual agreements with private companies.
 * [YODA - YALE OPEN DATA ACCESS](https://yoda.yale.edu/)
 
-
- 
+_source: "Data Resources in Health Science", Health Sciences Library, https://guides.lib.uw.edu/hsl/data/findclin_
