@@ -23,6 +23,8 @@ Proprietary research data may also be available through individual agreements wi
 
 _source: "Data Resources in Health Science", Health Sciences Library, https://guides.lib.uw.edu/hsl/data/findclin_
 
+***
+
 ## Kaggle 
 Kaggle, a subsidiary of Google LLC, is an online community of data scientists and machine learning practitioners. Kaggle allows users to find and publish data sets, explore and build models in a web-based data-science environment, work with other data scientists and machine learning engineers, and enter competitions to solve data science challenges.
 
@@ -41,3 +43,9 @@ _source: "Kaggle", Wikipedia, https://en.wikipedia.org/wiki/Kaggle_
 * Versatile variables (different types of values in each column)
 * At least a 100 meaningful instances (rows)
 * Interpretable classification class variable
+* Hidden relationships interpretable as edges on a graph database
+
+We have found a dataset on Kaggle which seems to fulfil a lot of the criteria. It compiles demographic & pathogenic information of 299 patients for the prediction of heart failures
+
+### About the dataset (description, download and primary view)
+[Heart Failure Prediction Dataset](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data)
