@@ -4,21 +4,6 @@ managing data effectively is not practicable.
 
 ## Types of Database
 There are various types of databases used for storing different varieties of data.
-[Freecodecamp](https://www.freecodecamp.org/news/nosql-databases-5f6639ed9574/),
-[geeksforgeeks](https://www.geeksforgeeks.org/difference-between-centralized-database-and-distributed-database/)
-| Centralized Database | Relational Database | NoSql Databas| 
-| ------------- | ------------- | ------------- |
-|Data is stored in a single location.|Data stored in a table form, rows, and columns.|Stores data in tabular and other forms.| 
-|Data be accessed from different applications from different locations.  | Uses SQL for CURD operations| 
-|It takes the most time among the three to access the data. | It takes less time than centralized DBs.| These are faster for applications nowadays.| 
-|Modification and backup of data are easy.  |Modification and backup are not easy because of data being in different physical locations.| Backups are hard as additional tools are needed.|
-|Centralized DBs have more data consistently.  | Relational DBs are less consistent due to the replication of data.|Eventual consistency, the system becomes consistent with time.|
-|In case of a failure, the user cannot access the data.  | A failure won’t stop the user from accessing the data as there are multiple databases.| If a failure occurs during some object trying to reach eventual consistency, that data will be lost.|
-|It is a cheap database solution. | It is a more expensive solution. |It is an expensive solution but the scalability is cheaper as compared to relational DBs. | 
-||Microsoft SQL Server, Oracle DB, MySQL.|Graph databases, key-value stores, document databases.|
-
-
-
 Few are: [1][ JavaTPoint. Types of databases. 2018.](https://www.javatpoint.com/types-of-databases)
 ### Centralized Database:
 Centralized Database: It’s an easement to the users as they can access the stored
@@ -40,4 +25,28 @@ tables across databases. With the growth of such a dataset and the increased num
 longer a fit for these business requirements. Dealing with recursive queries will perform badly due to the computational and space complexity of recursively joining tables and will also cause redundancy.”_
 It has to be highly taken into consideration that _“The graph databases do not necessarily provide good performance in comparison to the relational
 databases. While graph databases offer an intuitive representation of data, relational databases offer better results when set operations are needed.”_
+
+After going through different sources on types of databases, the conclusion can be found in the following comparison.
+[Freecodecamp](https://www.freecodecamp.org/news/nosql-databases-5f6639ed9574/),
+[geeksforgeeks](https://www.geeksforgeeks.org/difference-between-centralized-database-and-distributed-database/)
+| Centralized Database | Relational Database | NoSql Databas| 
+| ------------- | ------------- | ------------- |
+|1. **Storage**|
+|Data is stored in a single location.|Data stored in a table form, rows, and columns.|Stores data in tabular and other forms.| 
+|2. **Accessibility**|
+|Data can be accessed from different applications from different locations.  | Uses SQL for CRUD operations| 
+|3. **Time Efficiency**|
+|It takes the most time among the three to access the data. | It takes less time than centralized DBs.| These are faster for applications nowadays.| 
+|4. **Modification**|
+|Modification and backup of data are easy.  |Modification and backup are not easy because of data being in different physical locations.| Backups are hard as additional tools are needed.|
+|5. **Consistency**|
+|Centralized DBs have more data consistently.  | Relational DBs are less consistent due to the replication of data.|Eventual consistency, the system becomes consistent with time.|
+|6. **Recovery**|
+|In case of a failure, the user cannot access the data.  | A failure won’t stop the user from accessing the data as there are multiple databases.| If a failure occurs during some object trying to reach eventual consistency, that data will be lost.|
+|7. **Cost**|
+|It is a cheap database solution. | It is a more expensive solution. |It is an expensive solution but the scalability is cheaper as compared to relational DBs. | 
+|8. **Examples**|
+||Microsoft SQL Server, Oracle DB, MySQL.|Graph databases, key-value stores, document databases.|
+
+
 
