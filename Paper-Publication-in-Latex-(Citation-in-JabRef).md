@@ -4,7 +4,7 @@
 * JabRef: Java, Alver, Batada, Reference.
 
 ### Download
-[JabRef](jabref.org) can be downloaded for Windows, macOS, and for Linux distributions.
+[JabRef](https://www.jabref.org/#download) can be downloaded for Windows, macOS, and for Linux distributions.
 
 ### How to cite?
 * Create a new library or open an existing one.
