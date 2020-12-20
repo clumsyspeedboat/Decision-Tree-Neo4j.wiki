@@ -9,7 +9,6 @@
 ### How to cite?
 * Create a new library or open an existing one.
 //image
-![](file:///C:/Users/TahaB/Desktop/Citations%20with%20JabRef/images/New%20Library.png)
 
 * Add new entries from the highlighted buttons.
 //image
