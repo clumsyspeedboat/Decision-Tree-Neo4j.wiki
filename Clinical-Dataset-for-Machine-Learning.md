@@ -52,3 +52,5 @@ We have compared 3 datasets to choose from and build our Machine Learning Algori
 
 ## Dataset Comparison 
 ![Dataset Survey](https://user-images.githubusercontent.com/57228346/102728727-c1dce280-432d-11eb-88a6-068fa24d1b43.png)
+
+Other than having a low no. of rows in the dataset, [***Heart Failure Prediction Dataset***](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) seems like a sensible choice for building a machine learning algorithm while implementing on Neo4j
