@@ -9,7 +9,7 @@ There are several statistical algorithms that can be uses to build a decision tr
 The table below provides a brief comparison between decision tree algorithms, The information from this table are gathered from various articles: [ResearchGate](https://www.researchgate.net/publication/279457799_Decision_tree_methods_applications_for_classification_and_prediction)
 ,[TowardsDataScience](https://towardsdatascience.com/the-complete-guide-to-decision-trees-28a4e3c7be14)
 
-| **Methods** | **CART** | **CHAID** | **C4.5** | 
+| **Methods** | **CART** | **C4.5** | **CHAID** | 
 | ------------- | ------------- | ------------- | ------------- |
 | Measures used to select input variable | Gini index | Gain Ratio | Chi-square or F-tests |
 | Pruning | Pre-pruning using a single-pass algorithm | Pre-pruning using a single-pass algorithm | Pre-pruning using Chi-square test for independence |
