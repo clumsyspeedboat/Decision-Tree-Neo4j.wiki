@@ -14,13 +14,13 @@ a logical manner. This serves as an immense contribution to the process of build
 part of training and testing an algorithm, a graph database inherently consists of relations and features predominant in its topology.
 Neo4j uses Cypher as its standard query language which is optimized for graphs.Neo4j is a declarative query language, therefore, can be used for describing visual patterns in graphs using ASCII-Art syntax. This makes Cypher queries much simpler and easier to write in compared to the SQL JOINs which are computationally expensive.
 ## Advantages and Disadvantages of Graph Databases:
-### Advantages of graph database are:
-* Query speed only dependent on the number of concrete relationships, and not on the amount of data. 
-* Results in real-time.
-* Clear and manageable representation of relationships.
-* Flexible and agile structures.
+| Advantages of graph database | Disadvantages of graph database|
+| ------------- | ------------- |
+|Query speed only dependent on the number of concrete relationships, and not on the amount of data.|Difficult to scale, as designed as one-tier architecture.|
+|Results in real-time.|No uniform query language.|
+|Clear and manageable representation of relationships.|
+|Flexible and agile structures.|
 
-### Disadvantages of graph database
-* Difficult to scale, as designed as one-tier architecture.
-* No uniform query language.
+
+
 
