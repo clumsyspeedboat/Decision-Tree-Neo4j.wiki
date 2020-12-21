@@ -45,17 +45,10 @@ _source: "Kaggle", Wikipedia, https://en.wikipedia.org/wiki/Kaggle_
 * Interpretable classification class variable
 * Hidden relationships interpretable as edges on a graph database
 
-We have found a dataset on Kaggle which seems to fulfil a lot of the criteria. It compiles demographic & pathogenic information of 299 patients for the prediction of heart failures
-
-### About the dataset (description, download and primary view)
-[Heart Failure Prediction Dataset](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data)
-
-### Acknowledgement
-```
-Citation
-Davide Chicco, Giuseppe Jurman: Machine learning can predict survival of patients with heart failure from serum creatinine and ejection fraction alone. BMC Medical Informatics and Decision Making 20, 16 (2020). (https://www.kaggle.com/andrewmvd/heart-failure-clinical-data)
-
-```
+We have compared 3 datasets to choose from and build our Machine Learning Algorithm
+* [***Heart Failure Prediction Dataset***](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) from Kaggle which seems to fulfil a lot of the criteria. It compiles demographic & pathogenic information of 299 patients for the prediction of heart failures
+* [***Metaprotein Study Dataset***](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Datasets/ALL_METAPROTEINS_ALL.xlsx%20-%20SignificanceTests_%20GROUP%201%20vs%20G.csv)
+* [***Biological Processes Study***](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Datasets/ALL_BIOL%20PROCESSES_ALL.xlsx%20-%20SignificanceTests_%20GROUP%201%20vs%20G.csv)
 
 ## Dataset Comparison 
 ![Dataset Survey](https://user-images.githubusercontent.com/57228346/102728727-c1dce280-432d-11eb-88a6-068fa24d1b43.png)
