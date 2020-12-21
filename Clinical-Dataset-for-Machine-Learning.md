@@ -57,4 +57,5 @@ Davide Chicco, Giuseppe Jurman: Machine learning can predict survival of patient
 
 ```
 
-### Dataset Comparison 
+## Dataset Comparison 
+![Dataset Survey](https://user-images.githubusercontent.com/57228346/102728727-c1dce280-432d-11eb-88a6-068fa24d1b43.png)
