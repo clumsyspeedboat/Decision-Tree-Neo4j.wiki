@@ -29,7 +29,7 @@ databases. While graph databases offer an intuitive representation of data, rela
 After going through different sources on types of databases, the conclusion can be found in the following comparison.
 [Freecodecamp](https://www.freecodecamp.org/news/nosql-databases-5f6639ed9574/),
 [geeksforgeeks](https://www.geeksforgeeks.org/difference-between-centralized-database-and-distributed-database/)
-| Centralized Database | Relational Database | NoSql Databas| 
+| Centralized Database | Relational Database | NoSql Database| 
 | ------------- | ------------- | ------------- |
 |1. **Storage**|
 |Data is stored in a single location.|Data stored in a table form, rows, and columns.|Stores data in tabular and other forms.| 
