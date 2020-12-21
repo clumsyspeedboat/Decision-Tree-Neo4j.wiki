@@ -55,12 +55,6 @@ We have found a dataset on Kaggle which seems to fulfil a lot of the criteria. I
 Citation
 Davide Chicco, Giuseppe Jurman: Machine learning can predict survival of patients with heart failure from serum creatinine and ejection fraction alone. BMC Medical Informatics and Decision Making 20, 16 (2020). (https://www.kaggle.com/andrewmvd/heart-failure-clinical-data)
 
-License
-CC BY 4.0
-
-Splash icon
-Icon by Freepik, available on Flaticon.
-
-Splash banner
-Wallpaper by jcomp, available on Freepik.
 ```
+
+### Dataset Comparison 
