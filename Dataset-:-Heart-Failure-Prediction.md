@@ -1,0 +1,54 @@
+## About the Dataset
+
+Cardiovascular diseases (CVDs) are the number 1 cause of death globally, taking an estimated 17.9 million lives each year, which accounts for 31% of all deaths worldwide.
+Heart failure is a common event caused by CVDs and this dataset contains 12 features that can be used to predict mortality by heart failure.
+
+Most cardiovascular diseases can be prevented by addressing behavioural risk factors such as tobacco use, unhealthy diet and obesity, physical inactivity and harmful use of alcohol using population-wide strategies.
+
+People with cardiovascular disease or who are at high cardiovascular risk (due to the presence of one or more risk factors such as hypertension, diabetes, hyperlipidaemia or already established disease) need early detection and management wherein a machine learning model can be of great help.
+
+## Acknowledgement
+```
+Citation
+Davide Chicco, Giuseppe Jurman: Machine learning can predict survival of patients with heart failure from serum creatinine and ejection fraction alone. BMC Medical Informatics and Decision Making 20, 16 (2020). (link)
+
+License
+CC BY 4.0
+
+```
+
+We have compared 3 datasets to choose from and build our Machine Learning Algorithm
+* [***Heart Failure Prediction Dataset***](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) from Kaggle which seems to fulfil a lot of the criteria. It compiles demographic & pathogenic information of 299 patients for the prediction of heart failures
+* [***Metaprotein Study Dataset***](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Datasets/ALL_METAPROTEINS_ALL.xlsx%20-%20SignificanceTests_%20GROUP%201%20vs%20G.csv)
+* [***Biological Processes Study***](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Datasets/ALL_BIOL%20PROCESSES_ALL.xlsx%20-%20SignificanceTests_%20GROUP%201%20vs%20G.csv)
+
+## Dataset Comparison 
+![Dataset Survey](https://user-images.githubusercontent.com/57228346/102728727-c1dce280-432d-11eb-88a6-068fa24d1b43.png)
+
+Other than having a low no. of rows in the dataset, [***Heart Failure Prediction Dataset***](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) seems like a sensible choice for building a machine learning algorithm while implementing on Neo4j
+
+## Variables in the Dataset
+* **Numeric Variables**
+
+| Variable  | Histogram  |Boxplot |
+|-----------|------------|--------|
+| **Age**: Numeric Age of Patient | ![Hist_Age](https://user-images.githubusercontent.com/57228346/104404735-aa270180-555b-11eb-9878-60e81e1ea340.png) |![Box_Age](https://user-images.githubusercontent.com/57228346/104404774-c75bd000-555b-11eb-8512-3cbfa31862df.png) |
+| **Creatinine Phosphokinase**: Also known as creatine kinase (CK) is the enzyme that catalyzes the reaction of creatine and adenosine triphosphate (ATP) to phosphocreatine and adenosine diphosphate (ADP). The phosphocreatine created from this reaction is used to supply tissues and cells that require substantial amounts of ATP like the brain, skeletal muscles, and the heart with their required ATP. The normal CPK level is considered to be 20 to 200 IU/L. Many conditions can cause derangement in CPK levels, including rhabdomyolysis, heart disease, kidney disease, or even certain medications <br> _source: ["Creatine Phosphokinase", NCBI](https://www.ncbi.nlm.nih.gov/books/NBK546624/)_ |![Hist_CreatinineP](https://user-images.githubusercontent.com/57228346/104405032-52d56100-555c-11eb-9d8c-b1d2ff72c0bc.png) |![Box_CreatinineP](https://user-images.githubusercontent.com/57228346/104405082-726c8980-555c-11eb-9d3f-c523afdd1a69.png) |
+| **Ejection Fraction**: A measurement of the percentage of blood leaving the heart each time it contracts. A reduced ejection fraction might indicate weakness of heart muscle, heart attack, heart valve problems &/or uncontrolled high blood pressure. An ejection fraction of 55 per cent or higher is considered normal. <br> _source: ["Ejection Fraction: What does it measure?", Mayo Clinic](https://www.mayoclinic.org/ejection-fraction/expert-answers/faq-20058286)_ |![Hist_EjectF](https://user-images.githubusercontent.com/57228346/104405639-c0ce5800-555d-11eb-8a47-10b969778615.png)|![Box_EjectF](https://user-images.githubusercontent.com/57228346/104405654-cc218380-555d-11eb-94f8-28c9f4156c0e.png)|
+| **Platelets**: Platelets are specialized disk-shaped cells in the bloodstream that are involved in the formation of blood clots that play an important role in heart attacks, strokes, and peripheral vascular disease. The number of platelets is routinely tested as part of the complete blood count (CBC). Normal counts range from 150 000 to 450 000. <br> _source: ["Platelets and Cardiovascular Disease", Circulation](https://www.ahajournals.org/doi/full/10.1161/01.CIR.0000086897.15588.4B#:~:text=In%20cardiology%2C%20the%20most%20frequent,of%20congestive%20heart%20failure%20(diuretics))_| <img src="https://user-images.githubusercontent.com/57228346/104407747-aa76cb00-5562-11eb-86f1-4e5f6918079a.png"  width="2000"/> | <img src="https://user-images.githubusercontent.com/57228346/104407799-c4b0a900-5562-11eb-928c-5b86e8acea3a.png" width="2000"/> |
+| **Serum Creatinine**: Creatinine is a waste product that forms when creatine, which is found in your muscle, breaks down. Creatinine levels in the blood can provide your doctor with information about how well your kidneys are working. People who are more muscular tend to have higher creatinine levels. Results may also vary depending on age and gender. In general, however, normal creatinine levels range from 0.9 to 1.3 mg/dL in men and 0.6 to 1.1 mg/dL in women who are 18 to 60 years old. Normal levels are roughly the same for people over 60. serum creatinine levels may be slightly elevated or higher than normal due to - dehydration, blocked urinary tract, reduced blood flow to the kidneys due to shock, congestive heart failure, or complications of diabetes <br> _source: ["Creatinine Blood Test", healthline](https://www.healthline.com/health/creatinine-blood#preparation)_| ![Hist_SerumC](https://user-images.githubusercontent.com/57228346/104408582-9a5feb00-5564-11eb-867f-06a9736e93b7.png) |![Box_SerumC](https://user-images.githubusercontent.com/57228346/104408611-a9469d80-5564-11eb-98a5-3f4cfe143359.png)|
+| **Serum Sodium**: A normal blood sodium level is between 135 and 145 milliequivalents per litre (mEq/L). Hyponatremia or low serum sodium level is typically defined as a serum sodium concentration of <135 mEq/L and is one of the most common biochemical disorders featured in heart failure patients, with a prevalence close to 25%. <br> _source: ["The prognosis of heart failure patients: Does sodium level play a significant role?", NCBI](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6224129/#:~:text=Hyponatremia%20or%20low%20serum%20sodium,or%20reducing%20the%20stroke%20volume.)_| ![Hist_SerumS](https://user-images.githubusercontent.com/57228346/104409206-0a22a580-5566-11eb-9aef-4adf561c6e8d.png) | ![Box_SerumS](https://user-images.githubusercontent.com/57228346/104409235-1ad31b80-5566-11eb-910b-750c53e5d906.png) |
+| **Time**: Follow up period (days)|![Hist_Time](https://user-images.githubusercontent.com/57228346/104409450-9c2aae00-5566-11eb-927f-197af9e5cea5.png)|![Box_Time](https://user-images.githubusercontent.com/57228346/104409476-a8167000-5566-11eb-8669-ea28c40ea4be.png)|
+
+
+
+
+
+
+
+
+
+
+
+
+
