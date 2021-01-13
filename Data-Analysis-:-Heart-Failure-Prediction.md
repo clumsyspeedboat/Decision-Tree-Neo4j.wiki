@@ -49,9 +49,9 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 |-----------|------------|
 | **Anaemia** is a decrease in the total amount of red blood cells (RBCs) or haemoglobin in the blood, or a lowered ability of the blood to carry oxygen which can worsen cardiac function because it causes cardiac stress  <br> _source: ["The role of anaemia in the progression of congestive heart failure. Is there a place for erythropoietin and intravenous iron?", PubMed](https://pubmed.ncbi.nlm.nih.gov/15593047/#:~:text=The%20anemia%20itself%20can%20worsen,further%20stress%20to%20the%20heart.)_ |![Bar_Anaemia](https://user-images.githubusercontent.com/57228346/104525596-c3ce5480-5600-11eb-8ef4-5028430380ea.png)|
 | **Diabetes** is a metabolic disease that causes high blood sugar. People who have Type 2 diabetes, characterized by elevated blood sugar levels, are two to four times more likely to develop heart failure than someone without diabetes. <br> _source: ["Diabetes and heart failure are linked; treatment should be too", heart.org](https://www.heart.org/en/news/2019/06/06/diabetes-and-heart-failure-are-linked-treatment-should-be-too#:~:text=People%20who%20have%20Type%202,a%20risk%20factor%20for%20diabetes.)_ |![Bar_Diabetes](https://user-images.githubusercontent.com/57228346/104526065-dd23d080-5601-11eb-9136-a2eb22db598b.png)|
-|High Blood Pressure |![Bar_HighBP](https://user-images.githubusercontent.com/57228346/104526158-0b091500-5602-11eb-86cf-a36b8507529e.png)|
-| Sex |![Bar_Sex](https://user-images.githubusercontent.com/57228346/104526191-207e3f00-5602-11eb-8a26-ff729936b2ca.png)|
-| Smoking |![Bar_Smoking](https://user-images.githubusercontent.com/57228346/104526207-2b38d400-5602-11eb-988d-8126a87d06a1.png)|
+| **High Blood Pressure** |![Bar_HighBP](https://user-images.githubusercontent.com/57228346/104526158-0b091500-5602-11eb-86cf-a36b8507529e.png)|
+| **Sex** |![Bar_Sex](https://user-images.githubusercontent.com/57228346/104526191-207e3f00-5602-11eb-8a26-ff729936b2ca.png)|
+| **Smoking** |![Bar_Smoking](https://user-images.githubusercontent.com/57228346/104526207-2b38d400-5602-11eb-988d-8126a87d06a1.png)|
 
 ***
 
