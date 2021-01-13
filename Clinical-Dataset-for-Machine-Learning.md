@@ -8,7 +8,7 @@ Even though such data is not generally available to outsiders for open research,
 *  [Stanford Center for Clinical Informatics](http://med.stanford.edu/researchit.html)
 
 ### Patient Disease Registries
-For widespread chronic conditions such as cancer, diabetes, heart disease, asthma, Alzheimer's disease etc, digital entries are sometimes kept to study a narrow prospect of the condition. They contain critical information in regard to the patient management system.
+For widespread chronic conditions such as cancer, diabetes, heart disease, asthma, Alzheimer's disease etc, digital entries are sometimes kept to study a narrow prospect of the condition. They contain critical information regarding the patient management system.
 * [Global Alzheimer's Association Interactive Network (GAAIN)](http://www.gaain.org/)
 * [National Cardiovascular Data Registry (NCDR)](https://cvquality.acc.org/NCDR-Home)
 
@@ -31,7 +31,7 @@ Kaggle, a subsidiary of Google LLC, is an online community of data scientists an
 ### Kaggle's services
 * Machine learning competitions: this was Kaggle's first product. Companies post problems and machine learners compete to build the best algorithm.
 * Kaggle Kernels: a cloud-based workbench for data science and machine learning. Allows data scientists to share code and analysis in Python and R. Over 150K "kernels" (code snippets) have been shared on Kaggle covering everything from sentiment analysis to object detection.
-* Public datasets platform: community members share datasets with each other. Has datasets on everything from bone x-rays to results from boxing bouts.
+* Public datasets platform: community members share datasets. Has datasets on everything from bone x-rays to results from boxing bouts.
 * Kaggle Learn: for short-form AI education.
 * Jobs board: employers post machine learning and AI jobs.
 
