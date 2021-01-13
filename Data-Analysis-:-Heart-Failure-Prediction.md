@@ -28,9 +28,10 @@ We have compared 3 datasets to choose from and build our Machine Learning Algori
 Other than having a low no. of rows in the dataset, [***Heart Failure Prediction Dataset***](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) seems like a sensible choice for building a machine learning algorithm while implementing on Neo4j
 
 ## Variables in the Dataset
-* **Numeric Variables**
 
-| Variable  | Histogram  |Boxplot |
+### Numeric Variables
+
+| Variable  | Histogram  |Box Plot |
 |-----------|------------|--------|
 | **Age**: Numeric Age of Patient | ![Hist_Age](https://user-images.githubusercontent.com/57228346/104404735-aa270180-555b-11eb-9878-60e81e1ea340.png) |![Box_Age](https://user-images.githubusercontent.com/57228346/104404774-c75bd000-555b-11eb-8512-3cbfa31862df.png) |
 | **Creatinine Phosphokinase**: Also known as creatine kinase (CK) is the enzyme that catalyzes the reaction of creatine and adenosine triphosphate (ATP) to phosphocreatine and adenosine diphosphate (ADP). The phosphocreatine created from this reaction is used to supply tissues and cells that require substantial amounts of ATP like the brain, skeletal muscles, and the heart with their required ATP. The normal CPK level is considered to be 20 to 200 IU/L. Many conditions can cause derangement in CPK levels, including rhabdomyolysis, heart disease, kidney disease, or even certain medications <br> _source: ["Creatine Phosphokinase", NCBI](https://www.ncbi.nlm.nih.gov/books/NBK546624/)_ |![Hist_CreatinineP](https://user-images.githubusercontent.com/57228346/104405032-52d56100-555c-11eb-9d8c-b1d2ff72c0bc.png) |![Box_CreatinineP](https://user-images.githubusercontent.com/57228346/104405082-726c8980-555c-11eb-9d3f-c523afdd1a69.png) |
@@ -40,14 +41,24 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 | **Serum Sodium**: A normal blood sodium level is between 135 and 145 milliequivalents per litre (mEq/L). Hyponatremia or low serum sodium level is typically defined as a serum sodium concentration of <135 mEq/L and is one of the most common biochemical disorders featured in heart failure patients, with a prevalence close to 25%. <br> _source: ["The prognosis of heart failure patients: Does sodium level play a significant role?", NCBI](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6224129/#:~:text=Hyponatremia%20or%20low%20serum%20sodium,or%20reducing%20the%20stroke%20volume.)_| ![Hist_SerumS](https://user-images.githubusercontent.com/57228346/104409206-0a22a580-5566-11eb-9aef-4adf561c6e8d.png) | ![Box_SerumS](https://user-images.githubusercontent.com/57228346/104409235-1ad31b80-5566-11eb-910b-750c53e5d906.png) |
 | **Time**: Follow up period (days)|![Hist_Time](https://user-images.githubusercontent.com/57228346/104409450-9c2aae00-5566-11eb-927f-197af9e5cea5.png)|![Box_Time](https://user-images.githubusercontent.com/57228346/104409476-a8167000-5566-11eb-8669-ea28c40ea4be.png)|
 
+***
 
+### Categorical(Nominal) Variables
 
+| Variable  | Bar Plot  |
+|-----------|------------|
+| **Anaemia** is a decrease in the total amount of red blood cells (RBCs) or haemoglobin in the blood, or a lowered ability of the blood to carry oxygen which can worsen cardiac function because it causes cardiac stress  <br> _source: ["The role of anaemia in the progression of congestive heart failure. Is there a place for erythropoietin and intravenous iron?", PubMed](https://pubmed.ncbi.nlm.nih.gov/15593047/#:~:text=The%20anemia%20itself%20can%20worsen,further%20stress%20to%20the%20heart.)_ |![Bar_Anaemia](https://user-images.githubusercontent.com/57228346/104525596-c3ce5480-5600-11eb-8ef4-5028430380ea.png)|
+| **Diabetes** is a metabolic disease that causes high blood sugar. People who have Type 2 diabetes, characterized by elevated blood sugar levels, are two to four times more likely to develop heart failure than someone without diabetes. <br> _source: ["Diabetes and heart failure are linked; treatment should be too", heart.org](https://www.heart.org/en/news/2019/06/06/diabetes-and-heart-failure-are-linked-treatment-should-be-too#:~:text=People%20who%20have%20Type%202,a%20risk%20factor%20for%20diabetes.)_ |![Bar_Diabetes](https://user-images.githubusercontent.com/57228346/104526065-dd23d080-5601-11eb-9136-a2eb22db598b.png)|
+|High Blood Pressure |![Bar_HighBP](https://user-images.githubusercontent.com/57228346/104526158-0b091500-5602-11eb-86cf-a36b8507529e.png)|
+| Sex |![Bar_Sex](https://user-images.githubusercontent.com/57228346/104526191-207e3f00-5602-11eb-8a26-ff729936b2ca.png)|
+| Smoking |![Bar_Smoking](https://user-images.githubusercontent.com/57228346/104526207-2b38d400-5602-11eb-988d-8126a87d06a1.png)|
 
+***
 
+## Correlation between Variables
+### Scatter Plots
 
-
-
-
+![Scatter Plots](https://user-images.githubusercontent.com/57228346/104526326-60452680-5602-11eb-9974-c29a58cc59c1.png)
 
 
 
