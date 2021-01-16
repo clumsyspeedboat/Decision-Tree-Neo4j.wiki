@@ -33,6 +33,6 @@ Weka gives us options to evaluate accuracy on:-
      * Cross-validation: It iteratively divides datasets into two chunks. The larger chunk is used for training and the smaller ones for testing. the model is trained and evaluated and the process is repeated a number of times and the average of the results is taken.
      * In Weka we can see Stats like precision, recall for any classifier we train along with accuracy. Although accuracy is the first metric that comes into play while evaluating a classifier but it doesn't always give us the entire information, especially in datasets where one class is rare. Hence when we evaluate classifiers we have to look at accuracy, both on positive and negative cases.
 
-## 3.3 Feature Selection:
+## 3.3 Feature Selection
 Weka provides a platform to choose the attributes that are of utmost importance. A method not for training the model but just to explore the dataset.
 Under the filter tab, we can hit the supervised>attribute>attribute selection section. Just for example under attribute selection, we can choose info gain as a method and ranker as a search. After complying we can see, how the attributes are sorted by how useful they are in predicting the label.
