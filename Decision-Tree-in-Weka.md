@@ -28,11 +28,12 @@ The classifier's output screen depicts a J48 trained tree. As always to analyze,
 
 ## 3.2 Accuracy
 Weka gives us options to evaluate accuracy on:-
+
 Accuracy on the training set: This isn't really useful in the real world. As always in machine learning our goal is to generalize from the training data. Ideally, we want a model that performs well on the unseen data. To simulate this either we test the model on a separate test set or separate the existing file into training and test data.
 In Weka we can see Stats like precision, recall for any classifier we train along with accuracy. Although accuracy is the first metric that comes into play while evaluating a classifier but it doesn't always give us the entire information, especially in datasets where one class is rare. Hence when we evaluate classifiers we have to look at accuracy, both on positive and negative cases.
 
 ## 3.3 Cross-validation
-The cross-validation technique iteratively divides datasets into two chunks. The larger chunk is used for training and the smaller ones for testing. The model is trained and evaluated and the process is repeated a number of times and the average of the results is taken. In weka, this could be browned by setting the cross-validation tab.
+The cross-validation technique iteratively divides datasets into two chunks. The larger chunk is used for training and the smaller ones for testing. The model is trained and evaluated and the process is repeated a number of times and the average of the results are taken. In weka, this could be browned by setting the cross-validation tab.
 
 ## 3.3 Feature Selection
 Weka provides a platform to choose the attributes that are of utmost importance. A method not for training the model but just to explore the dataset.
