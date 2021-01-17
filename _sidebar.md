@@ -18,5 +18,6 @@
 * [Decision Tree in JAVA]()
 * [Decision Tree in Weka](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-Weka)
 
-
+## Decision Tree Implementation
+* [R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-R)
 
