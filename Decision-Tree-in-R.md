@@ -1,0 +1,35 @@
+## Unsupervised Learning Algorithms
+
+Before building our decision tree model in R, we have done our data analysis beforehand.
+[Click here to see our analysis results](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
+
+After our preliminary analysis on each variable, we decided to run Principal Component Analysis on our data, implemented on the numeric variable columns only to visualize strong correlating variables and realize their weights on the Principal Components. We have plotted a Biplot to visualize both variable loading and individual points
+
+![PCA Biplot](https://user-images.githubusercontent.com/57228346/104845050-b997a900-58d3-11eb-803c-f40f4f4f3855.png)
+
+***
+## Decision Tree (CART)
+
+We have implemented our first Decision Tree in CART for comparison with C5.0 dataset at hand
+* We have taken (2/3)rd of our dataset to be used as Training Dataset & (1/3)rd of our dataset to be used as Testing Dataset
+* Gini Index has been used for optimal split in nodes
+
+![Decision Tree_R_Cart](https://user-images.githubusercontent.com/57228346/104852712-d2688480-58fc-11eb-938b-15552de24461.png)
+
+We can definitely notice overfitting as it has yet to be pruned. We tried to measure the accuracy by taking predictions out of the algorithm using the Testing Set
+
+### Confusion Matrix
+
+![ConfMatr_CART](https://user-images.githubusercontent.com/57228346/104853313-49ebe300-5900-11eb-97c7-eff05cf4c54e.PNG)
+
+***
+
+## Decision Tree (C5.0)
+
+![Decision Tree_R_C5](https://user-images.githubusercontent.com/57228346/104853367-a949f300-5900-11eb-975c-305bb38932b1.PNG)
+
+### Confusion Matrix
+
+![ConfMatr_C5](https://user-images.githubusercontent.com/57228346/104853465-5cb2e780-5901-11eb-8732-4219a2a9bace.PNG)
+
+***
