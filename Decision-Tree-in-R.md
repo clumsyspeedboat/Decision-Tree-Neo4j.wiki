@@ -30,6 +30,6 @@ We can definitely notice overfitting as it has yet to be pruned. We tried to mea
 
 ### Confusion Matrix
 
-![ConfMatr_C5](https://user-images.githubusercontent.com/57228346/104853465-5cb2e780-5901-11eb-8732-4219a2a9bace.PNG)
+![ConfMatr_C5](https://user-images.githubusercontent.com/57228346/104853510-a7346400-5901-11eb-8735-7a0f8f8a215c.PNG)
 
 ***
