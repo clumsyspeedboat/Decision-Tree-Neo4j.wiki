@@ -39,3 +39,4 @@ We can definitely notice overfitting as it has yet to be pruned. We tried to mea
 **Accuracy = (56+14)/(56+14+7+17) = 74.47 %**
 
 ***
+There is a significant decrease in accuracy in C 5.0 from CART & this is mainly due to the higher number of leaf nodes present in the C 5.0 model than in CART. Without any pruning being performed on either of the models, the higher number of leaf nodes causes the Training Dataset to overfit & the Testing Dataset to underfit for C 5.0
