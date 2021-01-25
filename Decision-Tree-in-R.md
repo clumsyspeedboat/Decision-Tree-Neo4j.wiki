@@ -1,6 +1,6 @@
-## Unsupervised Learning Algorithms
+## [Click for R code](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Decision%20Tree%20Codes/Decision_Tree.R)
 
-### [Click for R code](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Decision%20Tree%20Codes/Decision_Tree.R)
+## Unsupervised Learning Algorithms
 
 Before building our decision tree model in R, we have done our data analysis beforehand.
 [Click here to see our analysis results](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
