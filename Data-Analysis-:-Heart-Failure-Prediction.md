@@ -42,8 +42,13 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 | **Time**: Follow up period (days)|![Hist_Time](https://user-images.githubusercontent.com/57228346/104409450-9c2aae00-5566-11eb-927f-197af9e5cea5.png)|![Box_Time](https://user-images.githubusercontent.com/57228346/104409476-a8167000-5566-11eb-8669-ea28c40ea4be.png)|
 
 ***
+### Distribution of Target Label - Death Event 
 
-### Categorical(Nominal) Variables
+![Death Event](https://user-images.githubusercontent.com/57228346/105649845-ff470980-5eb1-11eb-9e6e-6bc7a2dc8bc8.png)
+
+***
+
+### Categorical(Nominal) Variables (with respect to Target Label - Death Event)
 
 | Variable  | Bar Plot  |
 |-----------|------------|
