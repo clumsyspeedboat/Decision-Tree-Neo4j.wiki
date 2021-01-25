@@ -1,4 +1,4 @@
-## [Click for R code](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Decision%20Tree%20Codes/Decision_Tree%20(CART%20+%20C%205.0)).R)
+## [Click for R code](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Decision%20Tree%20Codes/Decision_Tree%20(CART%20+%20C%205.0))
 ### [Click here to see Data Analysis Results](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
 
 ## Unsupervised Learning Algorithms
