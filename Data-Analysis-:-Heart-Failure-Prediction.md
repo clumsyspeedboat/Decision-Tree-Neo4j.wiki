@@ -53,12 +53,17 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 | **Sex** |![Bar_Sex](https://user-images.githubusercontent.com/57228346/104526191-207e3f00-5602-11eb-8a26-ff729936b2ca.png)|
 | **Smoking** |![Bar_Smoking](https://user-images.githubusercontent.com/57228346/104526207-2b38d400-5602-11eb-988d-8126a87d06a1.png)|
 
+## Summary of Variables
+
+![Data_Analysis_Heart Failure Prediction](https://user-images.githubusercontent.com/57228346/105649257-c9088a80-5eaf-11eb-83cf-0a7a2d50f342.jpeg)
+
 ***
 
 ## Correlation between Variables
 ### Scatter Plots
 
 ![Scatter Plots](https://user-images.githubusercontent.com/57228346/104526326-60452680-5602-11eb-9974-c29a58cc59c1.png)
+
 
 
 
