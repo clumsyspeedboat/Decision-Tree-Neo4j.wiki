@@ -1,5 +1,7 @@
 ## Unsupervised Learning Algorithms
 
+### [Click for R code](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Decision%20Tree%20Codes/Decision_Tree.R)
+
 Before building our decision tree model in R, we have done our data analysis beforehand.
 [Click here to see our analysis results](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
 
@@ -12,11 +14,11 @@ After our preliminary analysis on each variable, we decided to run Principal Com
 
 We have implemented our first Decision Tree in CART for comparison with C5.0 dataset at hand
 * We have taken (2/3)rd of our dataset to be used as Training Dataset & (1/3)rd of our dataset to be used as Testing Dataset
-* Gini Index has been used for optimal split in nodes
+* Gini Index has been used for an optimal split in nodes
 
 ![Decision Tree_R_Cart](https://user-images.githubusercontent.com/57228346/104852712-d2688480-58fc-11eb-938b-15552de24461.png)
 
-We can definitely notice overfitting as it has yet to be pruned. We tried to measure the accuracy by taking predictions out of the algorithm using the Testing Set
+We can definitely notice overfitting as it has yet to be pruned. We tried to measure the accuracy by making predictions out of the algorithm using the Testing Set
 
 ### Confusion Matrix
 
