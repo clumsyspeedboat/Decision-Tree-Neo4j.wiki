@@ -24,7 +24,7 @@ We can definitely notice overfitting as it has yet to be pruned. We tried to mea
 
 ![ConfMatr_CART](https://user-images.githubusercontent.com/57228346/104853313-49ebe300-5900-11eb-97c7-eff05cf4c54e.PNG)
 
-Accuracy = (59+19)/(59+19+4+12) = 82.98 %
+**Accuracy = (59+19)/(59+19+4+12) = 82.98 %**
 
 ***
 
@@ -36,5 +36,6 @@ Accuracy = (59+19)/(59+19+4+12) = 82.98 %
 
 ![ConfMatr_C5](https://user-images.githubusercontent.com/57228346/104853510-a7346400-5901-11eb-8735-7a0f8f8a215c.PNG)
 
-Accuracy = (56+14)/(56+14+7+17) = 74.47 %
+**Accuracy = (56+14)/(56+14+7+17) = 74.47 %**
+
 ***
