@@ -7,8 +7,7 @@ Up to now, the research work on machine learning on graph-shaped data is sparse
 In this survey, we investigate the state of the art of the intersection in machine learning techniques and database systems with a focus on graph databases (i.e. graph-databases for machine learning). We classify the found techniques into those that are supplied with the data of database systems (external) or those that create a symbiosis with the database systems (internal). A crucial investigation is to determine time-consuming steps in machine learning algorithms and to identify the optimization potential of employing suitable data management techniques (e.g., suitable graph
 operators) for their performance improvement.
 
-![Mindmap_Graph Learning](https://user-images.githubusercontent.com/57228346/106401837-aa157580-6426-11eb-8d0f-b09877d4d0c4.png)
-
+![Mindmap_Graph Learning](https://user-images.githubusercontent.com/57228346/106403261-eef0da80-642d-11eb-90b3-b80c7ae79486.png)
 
 ### WP 2: Application of machine learning algorithms directly on the graph
 We investigate how to provision graph-shaped data for machine learning in a suitable and performant way. The idea is that instead of translating the graph data into CSV files and feeding the files into a machine learning algorithm, the already populated graph showing all attribute combinations as edges is a far more discrete input for a machine learning algorithm. For example, the graph-shaped data already represents a tree structure that could be traversed by decision tree learning, requiring only suitable graph operators and minor adaptation of the machine learning algorithms. Similar to decision tree learning, we assume that other machine learning algorithms can benefit from graph-shaped data. As a result, we expect to identify a set of graph operators that allow for efficient data provisioning for different external machine learning algorithms leading to a significant performance boost of the
