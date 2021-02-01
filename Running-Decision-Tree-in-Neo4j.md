@@ -5,21 +5,21 @@ This is an instruction on how to run decision tree in Neo4j according to Max de 
 ## 1. Clone the repository
 The first step is to clone the repository from the link above
 
-![Clone the repository](<a href="https://ibb.co/zrWVTYp"><img src="https://i.ibb.co/nbqMNv9/image-2021-02-01-042820.png" alt="image-2021-02-01-042820" border="0"></a>)
+<a href="https://ibb.co/zrWVTYp"><img src="https://i.ibb.co/nbqMNv9/image-2021-02-01-042820.png" alt="image-2021-02-01-042820" border="0"></a>
 
 ## 2. Build Maven file for the source code
 The next step is to use maven, to build a jar-file with the procedure for this project. The user need to package the project with Maven. This step need to use software such as eclipse or IntelliJ.
 
-![Maven Build in Eclipse](<a href="https://ibb.co/dt7r9pN"><img src="https://i.ibb.co/FXnKvYQ/image-2021-02-01-043415.png" alt="image-2021-02-01-043415" border="0"></a>)
+<a href="https://ibb.co/dt7r9pN"><img src="https://i.ibb.co/FXnKvYQ/image-2021-02-01-043415.png" alt="image-2021-02-01-043415" border="0"></a>
 
 ## 3. Copy Jar file to Neo4j plugins directory
 After the 2nd step a Jar file will be created.
 
-![Created Jar file](<a href="https://ibb.co/gDgTGht"><img src="https://i.ibb.co/2jKtwHc/image-2021-02-01-043806.png" alt="image-2021-02-01-043806" border="0"></a>)
+<a href="https://ibb.co/gDgTGht"><img src="https://i.ibb.co/2jKtwHc/image-2021-02-01-043806.png" alt="image-2021-02-01-043806" border="0"></a>
 
 The user then need to copy this file and paste it into the Neo4j plugins directory.
 
-![Open Neo4j Project directory](<a href="https://ibb.co/dggXd53"><img src="https://i.ibb.co/NSSf8yk/image-2021-02-01-044007.png" alt="image-2021-02-01-044007" border="0"></a>)
+<a href="https://ibb.co/dggXd53"><img src="https://i.ibb.co/NSSf8yk/image-2021-02-01-044007.png" alt="image-2021-02-01-044007" border="0"></a>
 
 ## 4. Copy two additional files to Neo4j plugins directory
 The next step is to download 2 additional files (link below) and copy them into the Neo4j plugins directory.
@@ -28,7 +28,7 @@ The next step is to download 2 additional files (link below) and copy them into 
 
 [janino-3.0.8.jar](https://jar-download.com/artifacts/org.codehaus.janino/janino/3.0.8/source-code)
 
-![Copy additional files to Neo4j plugins directory](<a href="https://ibb.co/wNSvjwM"><img src="https://i.ibb.co/PZcS09w/image-2021-02-01-044602.png" alt="image-2021-02-01-044602" border="0"></a>)
+<a href="https://ibb.co/wNSvjwM"><img src="https://i.ibb.co/PZcS09w/image-2021-02-01-044602.png" alt="image-2021-02-01-044602" border="0"></a>
 
 ## 5. Edit Neo4j/conf/neo4j.conf file
 Add the line below in to your Neo4j/conf/neo4j.conf file
@@ -68,12 +68,12 @@ To call the decision tree in Neo4j run the example lines below
 
 **CALL com.maxdemarzi.traverse.decision_tree('bar entrance', {gender:'male', age:'20'}) yield path return path;**
 
-![Example 1](<a href="https://ibb.co/RvC1nqX"><img src="https://i.ibb.co/cgNP5jW/image-2021-02-01-045557.png" alt="image-2021-02-01-045557" border="0"></a>)
+<a href="https://ibb.co/RvC1nqX"><img src="https://i.ibb.co/cgNP5jW/image-2021-02-01-045557.png" alt="image-2021-02-01-045557" border="0"></a>
 
 **CALL com.maxdemarzi.traverse.decision_tree('bar entrance', {gender:'female', age:'19'}) yield path return path;**
 
-![Example 2](<a href="https://ibb.co/6ZGhfZX"><img src="https://i.ibb.co/Jd8LMd3/image-2021-02-01-045716.png" alt="image-2021-02-01-045716" border="0"></a>)
+<a href="https://ibb.co/6ZGhfZX"><img src="https://i.ibb.co/Jd8LMd3/image-2021-02-01-045716.png" alt="image-2021-02-01-045716" border="0"></a>
 
-**CALL com.maxdemarzi.traverse.decision_tree('bar entrance', {gender:'male', age:'23'}) yield path return path;     **
+**CALL com.maxdemarzi.traverse.decision_tree('bar entrance', {gender:'male', age:'23'}) yield path return path;**
 
-![Example 3](<a href="https://ibb.co/1ZnSwdW"><img src="https://i.ibb.co/H72Jkx8/image-2021-02-01-045808.png" alt="image-2021-02-01-045808" border="0"></a>)
+<a href="https://ibb.co/1ZnSwdW"><img src="https://i.ibb.co/H72Jkx8/image-2021-02-01-045808.png" alt="image-2021-02-01-045808" border="0"></a>
