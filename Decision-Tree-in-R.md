@@ -57,4 +57,4 @@ We have taken (2/3)rd of our dataset to be used as [Training Dataset](https://gi
 **Accuracy = (55+23)/(55+23+8+11) = 80.41 %**
 
 ***
-There is a significant decrease in accuracy in C 5.0 from CART & this is mainly due to the higher number of leaf nodes present in the C 5.0 model than in CART. Without any pruning being performed on either of the models, the higher number of leaf nodes causes the Training Dataset to overfit & the Testing Dataset to underfit for C 5.0
+There is a significant decrease in accuracy in C 4.5 from CART (also C 5.0) & this might be due to the higher number of leaf nodes present in the C 5.0 model than in CART. Without any pruning being performed on either of the models, the higher number of leaf nodes causes the Training Dataset to overfit & the Testing Dataset to underfit for C 4.5
