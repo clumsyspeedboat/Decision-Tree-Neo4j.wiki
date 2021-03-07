@@ -4,6 +4,7 @@
 * [Databases](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Database-Systems)
 * [Graph Databases](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Graph-Database)
 * [Neo4j & Cypher Queries](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Neo4j)
+* [GPU Computing](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/GPU-Computing-in-Neo4j)
 
 ## Paper Publication
 * [Paper Publication](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Paper-Publication-in-Latex-(Citation-in-JabRef))
