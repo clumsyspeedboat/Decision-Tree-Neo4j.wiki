@@ -27,6 +27,8 @@ We have compared 3 datasets to choose from and build our Machine Learning Algori
 
 Other than having a low no. of rows in the dataset, [***Heart Failure Prediction Dataset***](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) seems like a sensible choice for building a machine learning algorithm while implementing on Neo4j
 
+***
+# R
 ## Variables in the Dataset
 
 ### Numeric Variables
@@ -42,11 +44,6 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 | **Time**: Follow up period (days)|![Hist_Time](https://user-images.githubusercontent.com/57228346/104409450-9c2aae00-5566-11eb-927f-197af9e5cea5.png)|![Box_Time](https://user-images.githubusercontent.com/57228346/104409476-a8167000-5566-11eb-8669-ea28c40ea4be.png)|
 
 ***
-### Distribution of Target Label - Death Event 
-
-![Death Event](https://user-images.githubusercontent.com/57228346/105649845-ff470980-5eb1-11eb-9e6e-6bc7a2dc8bc8.png)
-
-***
 
 ### Categorical(Nominal) Variables (with respect to Target Label - Death Event)
 
@@ -58,17 +55,23 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 | **Sex** |![Bar_Sex](https://user-images.githubusercontent.com/57228346/104526191-207e3f00-5602-11eb-8a26-ff729936b2ca.png)|
 | **Smoking** |![Bar_Smoking](https://user-images.githubusercontent.com/57228346/104526207-2b38d400-5602-11eb-988d-8126a87d06a1.png)|
 
-## Summary of Variables
-
-![Data_Analysis_Heart Failure Prediction](https://user-images.githubusercontent.com/57228346/105649257-c9088a80-5eaf-11eb-83cf-0a7a2d50f342.jpeg)
-
 ***
 
 ## Correlation between Variables
 ### Scatter Plots
 
 ![Scatter Plots](https://user-images.githubusercontent.com/57228346/104526326-60452680-5602-11eb-9974-c29a58cc59c1.png)
+***
+# Python
 
+## Class Label
+<img width="600" alt="Boxplot_python" src="https://user-images.githubusercontent.com/57228346/111094795-52494e80-853c-11eb-9866-9fd648fb845f.png">
+
+## Summary of Variables
+![Data_Analysis_Heart Failure Prediction](https://user-images.githubusercontent.com/57228346/105649257-c9088a80-5eaf-11eb-83cf-0a7a2d50f342.jpeg)
+
+## Pairplot
+<img width="1149" alt="pairplot_python" src="https://user-images.githubusercontent.com/57228346/111095146-21b5e480-853d-11eb-86b4-bc5e697300b3.png">
 
 
 
