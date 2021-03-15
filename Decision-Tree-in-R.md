@@ -16,7 +16,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 ![Decision_Tree_R_Cart](https://user-images.githubusercontent.com/57228346/108476718-a7be7280-7292-11eb-97a6-e1c0c5a5ae1f.png)
 
-### Confusion Matrix
+### Confusion Matrix: Prediction on Test Dataset
 
 <img width="600" alt="ConfMatr_CART_C5" src="https://user-images.githubusercontent.com/57228346/108479109-9cb91180-7295-11eb-8d58-5e2b1ce3cfb4.PNG">
 
@@ -28,7 +28,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 ![Decision_Tree_C4 5](https://user-images.githubusercontent.com/57228346/108542374-f0eae280-72e3-11eb-928f-3817b3920727.png)
 
-### Confusion Matrix
+### Confusion Matrix: Prediction on Test Dataset
 
 <img width="600" alt="ConfMatr_C4 5" src="https://user-images.githubusercontent.com/57228346/108543318-34921c00-72e5-11eb-819e-c2e54be4cb09.PNG">
 
@@ -42,7 +42,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 ![Decision_Tree_R_C5 0](https://user-images.githubusercontent.com/57228346/108542642-49ba7b00-72e4-11eb-874d-cd00db06ddec.png)
 
-### Confusion Matrix
+### Confusion Matrix: Prediction on Test Dataset
 
 <img width="600" alt="ConfMatr_CART_C5" src="https://user-images.githubusercontent.com/57228346/108479109-9cb91180-7295-11eb-8d58-5e2b1ce3cfb4.PNG">
 
