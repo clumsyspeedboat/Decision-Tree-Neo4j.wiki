@@ -18,5 +18,5 @@
 * [Data Analysis: Heart Failure Prediction Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
 
 ## Dataset: Heart Failure Prediction
-* [R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-R)
-* [Python](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-Python)
+* [Decision Tree in R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-R)
+* [Decision Tree in Python](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-Python)
