@@ -60,7 +60,7 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 ## Correlation between Variables
 ### Scatter Plots
 
-![Scatter Plots](https://user-images.githubusercontent.com/57228346/104526326-60452680-5602-11eb-9974-c29a58cc59c1.png)
+![Scatter Plots (Pairplot in Python)](https://user-images.githubusercontent.com/57228346/104526326-60452680-5602-11eb-9974-c29a58cc59c1.png)
 ***
 # Python
 
