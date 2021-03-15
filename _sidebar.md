@@ -6,10 +6,6 @@
 * [Neo4j & Cypher Queries](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Neo4j)
 * [GPU Computing](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/GPU-Computing-in-Neo4j)
 
-## Paper Publication
-* [Paper Publication](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Paper-Publication-in-Latex-(Citation-in-JabRef))
-
-
 ## Survey of Decision Tree: Algorithms & Codes
 * [Decision Tree](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree)
 * [Decision Tree Algorithm Comparision](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-Algorithm-Comparision)
