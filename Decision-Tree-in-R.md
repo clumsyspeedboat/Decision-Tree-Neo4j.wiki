@@ -2,12 +2,6 @@
 ## [Click for Python code](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Heart%20Failure%20Prediction/Decision%20Tree%20Codes/Decision_Tree.ipynb)
 ### [Click here to see Data Analysis Results](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
 
-## Unsupervised Learning Algorithms
-
-After our preliminary analysis on each variable, we decided to run Principal Component Analysis on our data, implemented on the numeric variable columns only to visualize strong correlating variables and realize their weights on the Principal Components. We have plotted a Biplot to visualize both variable loading and individual points
-
-![PCA Biplot](https://user-images.githubusercontent.com/57228346/104845050-b997a900-58d3-11eb-803c-f40f4f4f3855.png)
-
 ***
 # Decision Tree 
 We have implemented the following algorithms of Decision Trees for comparison of accuracy
