@@ -62,6 +62,13 @@ Other than having a low no. of rows in the dataset, [***Heart Failure Prediction
 
 ![Scatter Plots](https://user-images.githubusercontent.com/57228346/104526326-60452680-5602-11eb-9974-c29a58cc59c1.png)
 ***
+## Unsupervised Learning Algorithms
+
+After our preliminary analysis on each variable, we decided to run Principal Component Analysis on our data, implemented on the numeric variable columns only to visualize strong correlating variables and realize their weights on the Principal Components. We have plotted a Biplot to visualize both variable loading and individual points
+
+![PCA Biplot](https://user-images.githubusercontent.com/57228346/104845050-b997a900-58d3-11eb-803c-f40f4f4f3855.png)
+***
+
 # Python
 
 ## Class Label
