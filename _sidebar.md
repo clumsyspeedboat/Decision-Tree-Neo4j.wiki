@@ -10,7 +10,7 @@
 * [Paper Publication](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Paper-Publication-in-Latex-(Citation-in-JabRef))
 
 
-## Survey of Decision Tree : Algorithms & Codes
+## Survey of Decision Tree: Algorithms & Codes
 * [Decision Tree](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree)
 * [Decision Tree Algorithm Comparision](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-Algorithm-Comparision)
 * [Decision Tree in JAVA]()
@@ -21,6 +21,6 @@
 * [Clinical Datasets for ML Algorithms](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Clinical-Dataset-for-Machine-Learning)
 * [Data Analysis: Heart Failure Prediction Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
 
-## Dataset : Heart Failure Prediction
+## Dataset: Heart Failure Prediction
 * [R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-R)
 * [Python](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-Python)
