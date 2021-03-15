@@ -15,7 +15,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 <img width="1681" alt="Gini_python" src="https://user-images.githubusercontent.com/57228346/111181560-65950200-85ae-11eb-9b32-02fb2a3e328b.png">
 
-### Confusion Matrix
+### Confusion Matrix: Prediction on Test Dataset
 
 <img width="600" alt="ConfMatr_Gini_Unpruned" src="https://user-images.githubusercontent.com/57228346/111215666-ace1b980-85d3-11eb-8941-d02936054054.PNG">
 
@@ -26,7 +26,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 <img width="1681" alt="Entropy_python" src="https://user-images.githubusercontent.com/57228346/111216256-7bb5b900-85d4-11eb-87d6-1b767aa9b9ef.png">
 
-### Confusion Matrix
+### Confusion Matrix: Prediction on Test Dataset
 
 <img width="600" alt="ConfMatr_Entropy_Unpruned" src="https://user-images.githubusercontent.com/57228346/111217789-3db99480-85d6-11eb-8cac-72359570127a.PNG">
 
