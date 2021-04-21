@@ -36,8 +36,6 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 ***
 
-***
-
 ## Decision Tree (C 5.0)
 
 ![Decision_Tree_R_C5 0](https://user-images.githubusercontent.com/57228346/108542642-49ba7b00-72e4-11eb-874d-cd00db06ddec.png)
