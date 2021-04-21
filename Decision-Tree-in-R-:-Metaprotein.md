@@ -5,6 +5,42 @@ We have implemented the following algorithms of Decision Trees for comparison of
 * C 4.5
 * C 5.0
 
-We have taken half (1/2) of our [Heart Failure Prediction Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Heart%20Failure%20Prediction/Heart%20Failure%20Prediction.csv) to be used as [Training Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Heart%20Failure%20Prediction/Training%20Dataset.csv) & (1/3)rd to be used as [Testing Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Heart%20Failure%20Prediction/Testing%20Dataset.csv)
+We have taken half (1/2) of our [Heart Failure Prediction Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Heart%20Failure%20Prediction/Heart%20Failure%20Prediction.csv) to be used as [Training Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Metaprotein/Training%20Dataset.csv) & (1/2) to be used as [Testing Dataset](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Metaprotein/Testing%20Dataset.csv)
+
+***
+
+## CART - Classification & Regression Trees
+
+![CART_Metaprotein](https://user-images.githubusercontent.com/57228346/115481336-b1416800-a24c-11eb-9f93-d7040e69d52f.png)
+
+### Confusion Matrix: Prediction on Test Dataset
+
+<img width="600" alt="CART_Metaprotein_cm" src="https://user-images.githubusercontent.com/57228346/115481470-f5cd0380-a24c-11eb-9828-a8433eb1c3ca.PNG">
+
+**Accuracy = 15/24 = 62.5 %**
+
+***
+
+## Decision Tree (C 4.5)
+
+![C4 5_Metaprotein](https://user-images.githubusercontent.com/57228346/115482331-b9020c00-a24e-11eb-8349-d94afd10b175.PNG)
+
+### Confusion Matrix: Prediction on Test Dataset
+
+<img width="600" alt="C4 5_Metaprotein_cm" src="https://user-images.githubusercontent.com/57228346/115482329-b8697580-a24e-11eb-846a-ae2c3728c0e1.PNG">
+
+**Accuracy = 17/24 = 70.8 %**
+
+***
+
+## Decision Tree (C 5.0)
+
+![C5_Metaprotein](https://user-images.githubusercontent.com/57228346/115483240-b0123a00-a250-11eb-8f2b-c03e87b628ce.png)
+
+### Confusion Matrix: Prediction on Test Dataset
+
+<img width="600" alt="C4 5_Metaprotein_cm" src="https://user-images.githubusercontent.com/57228346/115482329-b8697580-a24e-11eb-846a-ae2c3728c0e1.PNG">
+
+**Accuracy = 17/24 = 70.8 %**
 
 ***
