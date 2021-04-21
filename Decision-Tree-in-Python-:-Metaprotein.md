@@ -29,7 +29,7 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 <img width="400" alt="Full Tree__conf_matrix_gini" src="https://user-images.githubusercontent.com/56923775/115628879-9c72dc00-a301-11eb-8e05-9e28a052aee1.png">
 
-**Accuracy = 72/97 = 79.16 %**
+**Accuracy = 19/24 = 79.16 %**
 
 ***
 ## Information Gain (Entropy)
@@ -40,6 +40,6 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 <img width="400" alt="Full Tree_conf_entropy" src="https://user-images.githubusercontent.com/56923775/115628816-806f3a80-a301-11eb-8a49-2f87b2a66718.png">
 
-**Accuracy = 72/97 = 70.83 %**
+**Accuracy = 17/24 = 70.83 %**
 
 ***
