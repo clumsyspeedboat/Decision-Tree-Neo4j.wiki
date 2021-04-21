@@ -23,7 +23,7 @@ We have taken half (1/2) of our [Heart Failure Prediction Dataset](https://githu
 
 ## Decision Tree (C 4.5)
 
-![C4 5_Metaprotein](https://user-images.githubusercontent.com/57228346/115482331-b9020c00-a24e-11eb-8349-d94afd10b175.PNG)
+![C4 5_Metaprotein](https://user-images.githubusercontent.com/57228346/115483706-97eeea80-a251-11eb-8caf-0e40ad0642cf.PNG)
 
 ### Confusion Matrix: Prediction on Test Dataset
 
@@ -35,7 +35,7 @@ We have taken half (1/2) of our [Heart Failure Prediction Dataset](https://githu
 
 ## Decision Tree (C 5.0)
 
-![C5_Metaprotein](https://user-images.githubusercontent.com/57228346/115483240-b0123a00-a250-11eb-8f2b-c03e87b628ce.png)
+![C4 5_Metaprotein](https://user-images.githubusercontent.com/57228346/115483706-97eeea80-a251-11eb-8caf-0e40ad0642cf.PNG)
 
 ### Confusion Matrix: Prediction on Test Dataset
 
