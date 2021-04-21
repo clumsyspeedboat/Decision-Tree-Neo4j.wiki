@@ -17,7 +17,7 @@ We have taken (2/3)rd of our [Metaprotein Dataset](https://github.com/clumsyspee
 
 ### Confusion Matrix: Prediction on Test Dataset
 
-<img width="600" alt="Full Tree__conf_matrix_gini" src="https://user-images.githubusercontent.com/56923775/115628879-9c72dc00-a301-11eb-8e05-9e28a052aee1.png">
+<img width="400" alt="Full Tree__conf_matrix_gini" src="https://user-images.githubusercontent.com/56923775/115628879-9c72dc00-a301-11eb-8e05-9e28a052aee1.png">
 
 **Accuracy = 72/97 = 79.16 %**
 
@@ -28,7 +28,7 @@ We have taken (2/3)rd of our [Metaprotein Dataset](https://github.com/clumsyspee
 
 ### Confusion Matrix: Prediction on Test Dataset
 
-<img width="600" alt="Full Tree_conf_entropy" src="https://user-images.githubusercontent.com/56923775/115628816-806f3a80-a301-11eb-8a49-2f87b2a66718.png">
+<img width="400" alt="Full Tree_conf_entropy" src="https://user-images.githubusercontent.com/56923775/115628816-806f3a80-a301-11eb-8a49-2f87b2a66718.png">
 
 **Accuracy = 72/97 = 70.83 %**
 
