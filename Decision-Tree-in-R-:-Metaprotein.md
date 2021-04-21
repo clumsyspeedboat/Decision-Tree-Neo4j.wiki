@@ -9,7 +9,7 @@ We have implemented the following algorithms of Decision Trees for comparison of
 
 Metaproteins as rows and, patient data of three types with samples from each being tested for the presence of metaproteins in columns (along with metaprotein demographics)
 
-To suit our decision tree model, we removed the demographic columns for the dataset and transposed the data frame to turn metaproteins into columns/variables & patients as rows. 
+To suit our decision tree model, we removed the demographic columns from the dataset and have transposed the data frame to turn metaproteins into columns/variables & patients as rows. 
 
 We created a class label "Patient type" which has 3 factors - C, UC & CD
 
