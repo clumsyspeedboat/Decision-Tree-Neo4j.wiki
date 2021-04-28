@@ -19,7 +19,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 <img width="600" alt="ConfMatr_Gini_Unpruned" src="https://user-images.githubusercontent.com/57228346/111215666-ace1b980-85d3-11eb-8941-d02936054054.PNG">
 
-**Accuracy = 72/97 = 80.41 %**
+**Accuracy = 72/97 = 74.23 %**
 
 ***
 ## Information Gain (Entropy)
