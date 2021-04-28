@@ -30,6 +30,6 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 <img width="600" alt="ConfMatr_Entropy_Unpruned" src="https://user-images.githubusercontent.com/57228346/111217789-3db99480-85d6-11eb-8cac-72359570127a.PNG">
 
-**Accuracy = 72/97 = 80.41 %**
+**Accuracy = 72/97 = 74.23 %**
 
 ***
