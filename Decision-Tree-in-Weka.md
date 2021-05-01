@@ -17,6 +17,8 @@ When weka starts there are different interfaces, we used the explorer. we can fi
 Weka prefers to load data in the "ARFF format". ARFF is an acronym for Attribute-Relation File Format. It is an augmentation of the CSV file format. In these file formats, a header is used that provides metadata about the data types in the columns.
 After unfolding "heart_failure_clinical_records_dataset" locally in weka explorer, we learned about the attributes, instances, and the correlation between the attributes. Usually, in weka the last attribute in the dataset is taken as a class or label, clicking on these histograms can be visualized. Through histograms, it can be seen how different values correlate to the class that needs to be predicted.
 
+<img width="1681" alt="Weka1" src="https://user-images.githubusercontent.com/56923775/116782495-bba00500-aa89-11eb-957b-b9873cd473df.PNG">
+
 ## 2.3  Classifying the Datasets
 In Weka under the classifier tab, there is a whole bunch of built-in classifiers. Under decision trees, there are different types of decision tree algorithms namely Random Forest, DecisionStump, J48, etc.
 
@@ -32,9 +34,14 @@ Weka gives us options to evaluate accuracy on:-
 Accuracy on the training set: This isn't really useful in the real world. As always in machine learning our goal is to generalize from the training data. Ideally, we want a model that performs well on the unseen data. To simulate this either we test the model on a separate test set or separate the existing file into training and test data.
 In Weka we can see Stats like precision, recall for any classifier we train along with accuracy. Although accuracy is the first metric that comes into play while evaluating a classifier but it doesn't always give us the entire information, especially in datasets where one class is rare. Hence when we evaluate classifiers we have to look at accuracy, both on positive and negative cases.
 
+<img width="1681" alt="Weka2" src="https://user-images.githubusercontent.com/56923775/116782587-53055800-aa8a-11eb-9736-d258028de308.PNG">
+
+
 ## 3.3 Cross-validation
 The cross-validation technique iteratively divides datasets into two chunks. The larger chunk is used for training and the smaller ones for testing. The model is trained and evaluated and the process is repeated a number of times and the average of the results are taken. In weka, this could be browned by setting the cross-validation tab.
 
 ## 3.3 Feature Selection
 Weka provides a platform to choose the attributes that are of utmost importance. A method not for training the model but just to explore the dataset.
 Under the filter tab, we can hit the supervised>attribute>attribute selection section. Just for example under attribute selection, we can choose info gain as a method and ranker as a search. After complying we can see, how the attributes are sorted by how useful they are in predicting the label.
+
+<img width="1681" alt="Weka3" src="https://user-images.githubusercontent.com/56923775/116782550-146f9d80-aa8a-11eb-9468-8eb7ae87e8b8.PNG">
