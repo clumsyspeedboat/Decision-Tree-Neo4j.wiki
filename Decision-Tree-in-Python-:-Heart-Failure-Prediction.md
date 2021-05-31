@@ -54,7 +54,7 @@ A function was used to determine the optimal pruning value for the parameter "ma
 **Accuracy = 81.4 %**
 
 ***
-## Pruned Decision Tree: Information Gain
+## Pruned Decision Tree: Information Gain (Entropy)
 * depth = 3
 * leaf nodes = 7
 
