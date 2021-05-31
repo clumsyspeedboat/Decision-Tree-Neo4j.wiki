@@ -12,6 +12,8 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 ***
 ## Gini Index
+* depth = 5
+* leaf nodes = 16
 
 <img width="1681" alt="Gini_python" src="https://user-images.githubusercontent.com/57228346/111181560-65950200-85ae-11eb-9b32-02fb2a3e328b.png">
 
@@ -23,6 +25,8 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 ***
 ## Information Gain (Entropy)
+* depth = 8
+* leaf nodes = 26
 
 <img width="1681" alt="Entropy_python" src="https://user-images.githubusercontent.com/57228346/111216256-7bb5b900-85d4-11eb-87d6-1b767aa9b9ef.png">
 
@@ -42,6 +46,8 @@ A function was used to determine the optimal pruning value for the parameter "ma
 
 ***
 ## Pruned Decision Tree: Gini Index
+* depth = 3
+* leaf nodes = 4
 
 <img width="1681" alt="Gini_Pruned_python" src="https://user-images.githubusercontent.com/57228346/120235939-6c511e00-c25b-11eb-9d26-a7b01894dc03.png">
 
@@ -49,13 +55,11 @@ A function was used to determine the optimal pruning value for the parameter "ma
 
 ***
 ## Pruned Decision Tree: Information Gain
+* depth = 3
+* leaf nodes = 7
 
 <img width="1681" alt="Gini_entropy_pruned" src="https://user-images.githubusercontent.com/57228346/120236117-d8338680-c25b-11eb-891f-784f01a4e978.png">
 
 **Accuracy = 78.4 %**
 
 ***
-
-
-
-
