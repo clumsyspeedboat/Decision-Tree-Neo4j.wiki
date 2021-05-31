@@ -33,3 +33,29 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 **Accuracy = 72/97 = 74.23 %**
 
 ***
+## Pruning
+
+We realized the necessity of pruning the decision trees in python as a tree with a high number of leaf nodes and depth would be prone to overfitting.
+A function was used to determine the optimal pruning value for the parameter "max_depth". The final pruned trees have been made comparable to the [Decision Tree in R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-in-R-:-Heart-Failure-Prediction)
+
+<img width="600" alt="HeartFailure_bestEntropyandGini" src="https://user-images.githubusercontent.com/57228346/120235552-9a822e00-c25a-11eb-8792-c3c968e16b7c.png">
+
+***
+## Pruned Decision Tree: Gini Index
+
+<img width="1681" alt="Gini_Pruned_python" src="https://user-images.githubusercontent.com/57228346/120235939-6c511e00-c25b-11eb-9d26-a7b01894dc03.png">
+
+**Accuracy = 81.4 %**
+
+***
+## Pruned Decision Tree: Information Gain
+
+<img width="1681" alt="Gini_entropy_pruned" src="https://user-images.githubusercontent.com/57228346/120236117-d8338680-c25b-11eb-891f-784f01a4e978.png">
+
+**Accuracy = 78.4 %**
+
+***
+
+
+
+
