@@ -69,7 +69,7 @@ We realized the necessity of pruning the decision trees in python as a tree with
 
 ### Confusion Matrix: Prediction on Test Dataset
 
-<img width="400" alt="pruned_entropy_cf" src="https://user-images.githubusercontent.com/56923775/120397290-56fdf180-c338-11eb-9dd7-7fe3b7f11787.PNG">
+<img width="400" alt="pruned_entropy_cf" src="https://user-images.githubusercontent.com/56923775/120397839-5ade4380-c339-11eb-872f-baf6eb8bfebd.PNG">
 
 **Accuracy = 17/24 = 70.8 %**
 
