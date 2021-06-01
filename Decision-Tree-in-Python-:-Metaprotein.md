@@ -43,8 +43,7 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 ***
 ## Pruning
-
-We realized the necessity of pruning the decision trees in python as a tree with a high number of leaf nodes and depth would be prone to overfitting.
+ A tree that is too large risks overfitting the training data and poorly generalizing to new samples. We realized the necessity of pruning the decision trees by tuning parameters namely, "max_depth" and "max_leaf_nodes".
 
 <img width="600" alt="metaprotein_bestEntropyandGini" src="https://user-images.githubusercontent.com/56923775/120396494-ee624500-c336-11eb-9ac7-64d54a2c3ccb.PNG">
 
