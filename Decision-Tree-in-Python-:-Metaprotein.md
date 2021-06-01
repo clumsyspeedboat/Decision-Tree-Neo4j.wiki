@@ -42,3 +42,36 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 **Accuracy = 17/24 = 70.83 %**
 
 ***
+## Pruning
+
+We realized the necessity of pruning the decision trees in python as a tree with a high number of leaf nodes and depth would be prone to overfitting.
+
+<img width="600" alt="metaprotein_bestEntropyandGini" src="https://user-images.githubusercontent.com/56923775/120396494-ee624500-c336-11eb-9ac7-64d54a2c3ccb.PNG">
+
+***
+## Pruned Decision Tree: Gini Index
+* max_depth=1
+
+<img width="1681" alt="pruned_gini" src="https://user-images.githubusercontent.com/56923775/120396636-34b7a400-c337-11eb-9879-ca129d9e1088.PNG">
+
+### Confusion Matrix: Prediction on Test Dataset
+
+<img width="400" alt="pruned_gini_conf" src="https://user-images.githubusercontent.com/56923775/120396979-cc1cf700-c337-11eb-998e-de578f5e8aba.PNG">
+
+**Accuracy = 13/24 = 54.1 %**
+
+***
+## Pruned Decision Tree: Information Gain (Entropy)
+* max_depth = 2
+* max_leaf_nodes = 3
+
+<img width="1681" alt="pruned_ent" src="https://user-images.githubusercontent.com/56923775/120397197-2453f900-c338-11eb-99a7-4df1840f78a7.PNG">
+
+### Confusion Matrix: Prediction on Test Dataset
+
+<img width="400" alt="pruned_entropy_cf" src="https://user-images.githubusercontent.com/56923775/120397290-56fdf180-c338-11eb-9dd7-7fe3b7f11787.PNG">
+
+**Accuracy = 17/24 = 70.8 %**
+
+***
+
