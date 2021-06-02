@@ -21,6 +21,8 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 ***
 ## Gini Index
+* depth = 2
+* leaf nodes = 4
 
 <img width="1681" alt="Full Tree_gini" src="https://user-images.githubusercontent.com/56923775/115628955-ba404100-a301-11eb-8546-080a80ccf09b.png">
 
@@ -32,6 +34,8 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 ***
 ## Information Gain (Entropy)
+* depth = 2
+* leaf nodes = 4
 
 <img width="1681" alt="Full Tree_entropy" src="https://user-images.githubusercontent.com/56923775/115628752-646b9900-a301-11eb-91ce-9f0c078e52a0.png">
 
@@ -49,7 +53,8 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 ***
 ## Pruned Decision Tree: Gini Index
-* max_depth=1
+* depth = 1
+* leaf nodes = 2
 
 <img width="1681" alt="pruned_gini" src="https://user-images.githubusercontent.com/56923775/120396636-34b7a400-c337-11eb-9879-ca129d9e1088.PNG">
 
@@ -57,12 +62,12 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 <img width="400" alt="pruned_gini_conf" src="https://user-images.githubusercontent.com/56923775/120396979-cc1cf700-c337-11eb-998e-de578f5e8aba.PNG">
 
-**Accuracy = 13/24 = 54.1 %**
+**Accuracy = 54.1 %**
 
 ***
 ## Pruned Decision Tree: Information Gain (Entropy)
-* max_depth = 2
-* max_leaf_nodes = 3
+* depth = 2
+* leaf nodes = 3
 
 <img width="1681" alt="pruned_ent" src="https://user-images.githubusercontent.com/56923775/120397197-2453f900-c338-11eb-99a7-4df1840f78a7.PNG">
 
@@ -70,7 +75,6 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 <img width="400" alt="pruned_entropy_cf" src="https://user-images.githubusercontent.com/56923775/120397839-5ade4380-c339-11eb-872f-baf6eb8bfebd.PNG">
 
-**Accuracy = 17/24 = 70.8 %**
+**Accuracy = 70.8 %**
 
 ***
-
