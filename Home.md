@@ -1,6 +1,6 @@
 # Welcome to the Graph-Database-Learning-Algorithms-Neo4j- wiki!
 
-![Mindmap_new](https://user-images.githubusercontent.com/57228346/121114857-9a62cf00-c814-11eb-95f6-db117e430ea8.png)
+![Mindmap_new1](https://user-images.githubusercontent.com/57228346/122353319-39dc3c00-cf50-11eb-9101-f697cef9b454.png)
 
 
 ## Work Packages
