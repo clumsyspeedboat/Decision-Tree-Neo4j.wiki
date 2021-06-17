@@ -13,7 +13,7 @@
 * [Decision Tree](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree)
 * [Decision Tree Algorithm Comparision](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-Algorithm-Comparision)
 * [Decision Tree in Weka](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-Weka)
-* [Neo4j](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Running-Decision-Tree-in-Neo4j)
+* [Decision Tree in Neo4j](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Running-Decision-Tree-in-Neo4j)
 
 ## Survey of Dataset for ML Algorithms
 * [Clinical Datasets for ML Algorithms](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Clinical-Dataset-for-Machine-Learning)
