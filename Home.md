@@ -1,4 +1,4 @@
-# Graph-Database-Learning-Algorithms-Neo4j
+# Supervised Learning Algorithm Implementation on Neo4j 
 
 ## Schema
 ![Mindmap_new1](https://user-images.githubusercontent.com/57228346/122353319-39dc3c00-cf50-11eb-9101-f697cef9b454.png)
