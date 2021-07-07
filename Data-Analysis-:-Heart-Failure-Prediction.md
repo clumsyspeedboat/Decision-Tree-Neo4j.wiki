@@ -19,8 +19,8 @@ CC BY 4.0
 
 We have compared 3 datasets to choose from and build our Machine Learning Algorithm
 * [***Heart Failure Prediction Dataset***](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) from Kaggle which seems to fulfil a lot of the criteria. It compiles demographic & pathogenic information of 299 patients for the prediction of heart failures
-* [***Metaprotein Study Dataset***](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Datasets/ALL_METAPROTEINS_ALL.xlsx%20-%20SignificanceTests_%20GROUP%201%20vs%20G.csv)
-* [***Biological Processes Study***](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/blob/main/Datasets/ALL_BIOL%20PROCESSES_ALL.xlsx%20-%20SignificanceTests_%20GROUP%201%20vs%20G.csv)
+* ***Metaproteomic Study Dataset***
+* ***Biological Processes Study***
 
 ## Dataset Comparison 
 ![Dataset Survey](https://user-images.githubusercontent.com/57228346/102728727-c1dce280-432d-11eb-88a6-068fa24d1b43.png)
