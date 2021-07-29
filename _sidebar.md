@@ -1,10 +1,8 @@
 # [Home](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki)
 
-## Survey of Databases
+## Surveys: DBMS, Graph DBMS
 * [Databases](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Database-Systems)
 * [Graph Databases](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Graph-Database)
-
-## Survey of Neo4j - Graph Database
 * [Data Access for ML](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Access-for-ML)
 * [GPU Computing](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/GPU-Computing-in-Neo4j)
 
