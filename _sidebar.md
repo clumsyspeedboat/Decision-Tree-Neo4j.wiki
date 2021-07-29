@@ -27,3 +27,7 @@
 ## Dataset: Metaprotein
 * [Decision Tree in R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-R-:-Metaprotein)
 * [Decision Tree in Python](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Decision-Tree-in-Python-:-Metaprotein)
+
+## Dataset: Flu Classification
+* [Decision Tree in R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-Analysis-:-Flu-Classification)
+* [Decision Tree in python]()
