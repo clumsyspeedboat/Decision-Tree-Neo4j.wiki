@@ -25,7 +25,7 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 * depth = 3
 * leaf nodes = 4
 
-![Decision_Tree_R_Cart](![WhatsApp Image 2021-07-29 at 03 19 56](https://user-images.githubusercontent.com/57228346/127469125-21d3aa18-1781-45c4-b196-0f9d199d51b5.jpeg))
+![WhatsApp Image 2021-07-29 at 03 19 56](https://user-images.githubusercontent.com/57228346/127469125-21d3aa18-1781-45c4-b196-0f9d199d51b5.jpeg)
 
 ### Confusion Matrix: Prediction on Test Dataset
 
