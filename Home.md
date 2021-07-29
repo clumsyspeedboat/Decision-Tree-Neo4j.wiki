@@ -1,7 +1,7 @@
 # Supervised Learning Algorithm Implementation on Neo4j 
 
 ## Schema
-![Mindmap_new1](https://user-images.githubusercontent.com/57228346/122353319-39dc3c00-cf50-11eb-9101-f697cef9b454.png)
+![Mindmap_new](https://user-images.githubusercontent.com/57228346/127479621-5a2bb75d-7d08-4cf4-8f28-acb8b4bc6ccb.png)
 
 
 ## Work Packages
