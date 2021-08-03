@@ -10,9 +10,7 @@ We have implemented the following algorithms of Decision Trees for comparison of
 
 ### Acknowledgement
 ```
-Citation
 https://github.com/yoshihiko1218/COVID19ML
-
 ```
 The dataset, initially consisting of 1485 instances * 51 variables were reduced down to 13 variables. There are many null values in the dataset which is hard to handle in a dataset where symptoms variables are mostly input as strings. We got rid of most of the string variables with a lot of null values. Even after cutting the dataset down to 13 variables, there were still a lot of null values remaining. We have replaced all the null values
 * with "0" in the numeric variables
