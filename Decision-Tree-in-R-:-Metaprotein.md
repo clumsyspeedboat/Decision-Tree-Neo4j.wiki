@@ -16,7 +16,7 @@ To suit our decision tree model, we removed the demographic columns from the dat
 
 We created a class label "Patient type" which has 3 factors - C, UC & CD
 
-The metaprotein dataset has 2969 variables and 48 instances after the removal of demographic information. A vast majority of these variables are completely filled with 0 and they have an adverse effect on the accuracy of decision tree algorithms. We have chosen the 50 most abundant variables in the dataset and created our algorithms with them.
+The metaprotein dataset has 2970 variables and 48 instances after the removal of demographic information and the addition of the class label. A vast majority of these variables are completely filled with 0 and they have an adverse effect on the accuracy of decision tree algorithms. We have chosen the 50 most abundant variables in the dataset and created our algorithms with them.
 
 ### [Metaprotein Dataset with 50 most abundant variables](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/blob/main/Dataset%202%20-%20Metaprotein/Metaprotein_50.csv)
 
