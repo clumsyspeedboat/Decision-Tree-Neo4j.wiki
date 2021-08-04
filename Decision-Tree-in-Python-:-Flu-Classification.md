@@ -20,7 +20,7 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 
 ***
 
-## CART - Classification & Regression Trees
+## Gini Index
 * depth = 
 * leaf nodes = 
 
@@ -30,6 +30,20 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 
 <img width="600" alt="CART_Metaprotein_cm" src="https://user-images.githubusercontent.com/57228346/128101132-c31abd0e-cc7e-4a83-b677-132378848109.JPG">
 
-**Accuracy = 15/24 = 62.5 %**
+**Accuracy = 86.6 %**
 
 ***
+## Information Gain (Entropy)
+* depth = 
+* leaf nodes = 
+
+<img width="1681" alt="flu_ig" src="https://user-images.githubusercontent.com/57228346/128077066-ba7e103d-ceef-4057-bb73-2f726a80493d.png">
+
+### Confusion Matrix: Prediction on Test Dataset
+
+<img width="600" alt="WhatsApp Image 2021-07-29 at 03 26 06" src="![cf_entropy](https://user-images.githubusercontent.com/57228346/128101127-0f80e44f-7731-4e2c-b857-723640b54dfa.JPG)">
+
+**Accuracy = 92.2 %**
+
+***
+
