@@ -41,7 +41,7 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 
 ### Confusion Matrix: Prediction on Test Dataset
 
-<img width="600" alt="cf_entropy" src="https://user-images.githubusercontent.com/57228346/128101127-0f80e44f-7731-4e2c-b857-723640b54dfa.JPG">
+<img width="600" alt="cf_entropy" src="https://user-images.githubusercontent.com/57228346/128104403-c6081eeb-06cf-4957-ab0e-8c12980cc4fa.JPG">
 
 **Accuracy = 90.9%**
 
