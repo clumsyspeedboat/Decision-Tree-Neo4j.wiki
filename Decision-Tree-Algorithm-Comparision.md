@@ -9,17 +9,10 @@ There are several statistical algorithms that can be uses to build a decision tr
 The table below provides a brief comparison between decision tree algorithms, The information from this table are gathered from various articles: [ResearchGate](https://www.researchgate.net/publication/279457799_Decision_tree_methods_applications_for_classification_and_prediction)
 ,[TowardsDataScience](https://towardsdatascience.com/the-complete-guide-to-decision-trees-28a4e3c7be14)
 
-| **Methods** | **CART** | **C4.5** | **CHAID** | 
-| ------------- | ------------- | ------------- | ------------- |
-| Measures used to select input variable | Gini index | Gain Ratio | Chi-square or F-tests |
-| Pruning | Pre-pruning using a single-pass algorithm | Pre-pruning using a single-pass algorithm | Pre-pruning using Chi-square test for independence |
-| Dependent variable | Categorical or Continuous | Categorical or Continuous | Categorical |
-| Input variable | Categorical or Continuous | Categorical or Continuous | Categorical or Continuous|
-| Split at each node | Split on linear combinations | Multiple | Multiple|
+![dt](https://user-images.githubusercontent.com/57228346/128401170-b5940796-c9ea-4c60-abe2-9d80907258d9.png)
 
-## CHAID
-The Chi-squared Automatic Interaction Detection (CHAID) is an algorithms method that created multi-way Decision Trees. CHAID is suitable for classification and regression tasks. The Decision Trees that created by CHAID are tend to be wider rather then deeper. 
-CHAID is not the most powerful method in detecting smallest possible differences or fastest algorithm out there.
+
+## ID3
 
 ## CART
 CART is a Decision Tree algorithm that created binary classification or regression trees. It can handle data in raw form and can use the variables again in the same decision tree.
