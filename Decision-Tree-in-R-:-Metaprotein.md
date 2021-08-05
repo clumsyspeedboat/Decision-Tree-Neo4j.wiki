@@ -28,13 +28,13 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 * depth = 1
 * leaf nodes = 2
 
-![CART_Metaprotein](https://user-images.githubusercontent.com/57228346/115481336-b1416800-a24c-11eb-9f93-d7040e69d52f.png)
+![CART_Metaprotein](https://user-images.githubusercontent.com/19682074/128270385-52347a41-b465-4e02-9e1b-9f17bd0a54c2.PNG)
 
 ### Confusion Matrix: Prediction on Test Dataset
 
-<img width="600" alt="CART_Metaprotein_cm" src="https://user-images.githubusercontent.com/57228346/115481470-f5cd0380-a24c-11eb-9828-a8433eb1c3ca.PNG">
+<img width="200" alt="CART_Metaprotein_cm" src="https://user-images.githubusercontent.com/19682074/128270446-22aac593-ef1f-46d9-bb26-e130c6f638e4.PNG">
 
-**Accuracy = 15/24 = 62.5 %**
+**Accuracy =  66.667 %**
 
 ***
 
@@ -42,13 +42,13 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 * depth = 2
 * leaf nodes = 3
 
-![C4 5_Metaprotein](https://user-images.githubusercontent.com/57228346/115483706-97eeea80-a251-11eb-8caf-0e40ad0642cf.PNG)
+![C4 5_Metaprotein](https://user-images.githubusercontent.com/19682074/128271967-45549dde-273f-4656-a035-bdb4a0ef88bc.PNG)
 
 ### Confusion Matrix: Prediction on Test Dataset
 
-<img width="600" alt="C4 5_Metaprotein_cm" src="https://user-images.githubusercontent.com/57228346/115482329-b8697580-a24e-11eb-846a-ae2c3728c0e1.PNG">
+<img width="200" alt="C4 5_Metaprotein_cm" src="https://user-images.githubusercontent.com/19682074/128272009-767d2fe9-9fcf-45da-bf75-ebafe10ce043.PNG">
 
-**Accuracy = 17/24 = 70.8 %**
+**Accuracy = 70.8 %**
 
 ***
 
@@ -56,12 +56,12 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 * depth = 2
 * leaf nodes = 3
 
-![C4 5_Metaprotein](https://user-images.githubusercontent.com/57228346/115483706-97eeea80-a251-11eb-8caf-0e40ad0642cf.PNG)
+![C4 5_Metaprotein](https://user-images.githubusercontent.com/19682074/128271967-45549dde-273f-4656-a035-bdb4a0ef88bc.PNG)
 
 ### Confusion Matrix: Prediction on Test Dataset
 
-<img width="600" alt="C4 5_Metaprotein_cm" src="https://user-images.githubusercontent.com/57228346/115482329-b8697580-a24e-11eb-846a-ae2c3728c0e1.PNG">
+<img width="200" alt="C4 5_Metaprotein_cm" src="https://user-images.githubusercontent.com/19682074/128272009-767d2fe9-9fcf-45da-bf75-ebafe10ce043.PNG">
 
-**Accuracy = 17/24 = 70.8 %**
+**Accuracy = 70.8 %**
 
 ***
