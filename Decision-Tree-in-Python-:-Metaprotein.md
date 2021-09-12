@@ -23,7 +23,7 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 ***
 ## Gini Index
-* depth = 3
+* depth = 4
 * leaf nodes = 5
 
 <img width="1681" alt="Full Tree_gini" src="https://user-images.githubusercontent.com/19682074/128267399-809b739d-d24d-4fee-af55-13330ddb2216.png">
@@ -36,7 +36,7 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 
 ***
 ## Information Gain (Entropy)
-* depth = 3
+* depth = 4
 * leaf nodes = 5
 
 <img width="1681" alt="Full Tree_entropy" src="https://user-images.githubusercontent.com/19682074/128267675-ff3c977b-1546-4bab-9a58-7ff93c58ad26.PNG">
