@@ -13,7 +13,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 
 ***
 ## CART - Classification & Regression Trees
-* depth = 3
+* depth = 4
 * leaf nodes = 4
 
 ![Decision_Tree_R_Cart](https://user-images.githubusercontent.com/57228346/108476718-a7be7280-7292-11eb-97a6-e1c0c5a5ae1f.png)
@@ -27,7 +27,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 ***
 
 ## Decision Tree (C 4.5)
-* depth = 6
+* depth = 7
 * leaf nodes = 7
 
 ![Decision_Tree_C4 5](https://user-images.githubusercontent.com/57228346/108542374-f0eae280-72e3-11eb-928f-3817b3920727.png)
@@ -41,7 +41,7 @@ We have taken (2/3)rd of our [Heart Failure Prediction Dataset](https://github.c
 ***
 
 ## Decision Tree (C 5.0)
-* depth = 5
+* depth = 6
 * leaf nodes = 6
 
 ![Decision_Tree_R_C5 0](https://user-images.githubusercontent.com/57228346/108542642-49ba7b00-72e4-11eb-874d-cd00db06ddec.png)
