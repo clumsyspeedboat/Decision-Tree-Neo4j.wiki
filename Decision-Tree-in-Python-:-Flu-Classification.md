@@ -21,8 +21,8 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 ***
 
 ## Gini Index
-* depth = 
-* leaf nodes = 
+* depth = 16
+* leaf nodes = 105
 
 <img width="1681" alt="flu_gini" src="https://user-images.githubusercontent.com/57228346/128077064-ec739f59-3b8e-4468-8d28-34f1884a467b.png">
 
@@ -34,8 +34,8 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 
 ***
 ## Information Gain (Entropy)
-* depth = 
-* leaf nodes = 
+* depth = 23
+* leaf nodes = 106
 
 <img width="1681" alt="flu_ig" src="https://user-images.githubusercontent.com/57228346/128077066-ba7e103d-ceef-4057-bb73-2f726a80493d.png">
 
