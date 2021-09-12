@@ -20,7 +20,7 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 
 ***
 ## CART - Classification & Regression Trees
-* depth = 7
+* depth = 8
 * leaf nodes = 15
 
 ![WhatsApp Image 2021-07-29 at 03 19 56](https://user-images.githubusercontent.com/57228346/127469125-21d3aa18-1781-45c4-b196-0f9d199d51b5.jpeg)
@@ -34,7 +34,7 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 ***
 
 ## Decision Tree (C 4.5)
-* depth = 9
+* depth = 10
 * leaf nodes = 24
 
 ![WhatsApp Image 2021-07-29 at 03 23 06](https://user-images.githubusercontent.com/57228346/127469426-4db77787-9aa9-4295-b262-f17e2acb4ffa.jpeg)
@@ -48,7 +48,7 @@ We have taken (3/4)th of our [Flu Classification Dataset](https://github.com/clu
 ***
 
 ## Decision Tree (C 5.0)
-* depth = 11
+* depth = 12
 * leaf nodes = 26
 
 ![WhatsApp Image 2021-07-29 at 03 25 05](https://user-images.githubusercontent.com/57228346/127469641-fc97ca7d-66be-49bc-a03c-34c8bef11e65.jpeg)
