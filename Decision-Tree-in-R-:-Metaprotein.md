@@ -25,7 +25,7 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 ***
 
 ## CART - Classification & Regression Trees
-* depth = 1
+* depth = 2
 * leaf nodes = 2
 
 ![CART_Metaprotein](https://user-images.githubusercontent.com/19682074/128270385-52347a41-b465-4e02-9e1b-9f17bd0a54c2.PNG)
@@ -39,7 +39,7 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 ***
 
 ## Decision Tree (C 4.5)
-* depth = 2
+* depth = 3
 * leaf nodes = 3
 
 ![C4 5_Metaprotein](https://user-images.githubusercontent.com/19682074/128271967-45549dde-273f-4656-a035-bdb4a0ef88bc.PNG)
@@ -53,7 +53,7 @@ We have taken half (1/2) of our Metaprotein Dataset to be used as [Training Data
 ***
 
 ## Decision Tree (C 5.0)
-* depth = 2
+* depth = 3
 * leaf nodes = 3
 
 ![C4 5_Metaprotein](https://user-images.githubusercontent.com/19682074/128271967-45549dde-273f-4656-a035-bdb4a0ef88bc.PNG)
