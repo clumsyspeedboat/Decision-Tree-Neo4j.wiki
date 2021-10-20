@@ -28,3 +28,6 @@
 ## Dataset 3: Flu Classification
 * [Decision Tree in R](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-in-R-:-Flu-Classification)
 * [Decision Tree in Python](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-in-Python-:-Flu-Classification)
+
+## Dataset 4: Decision Tree Plugin
+* [Install Decision Tree Plugin in Neo4j](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Install-Decision-Tree-Plugin-in-Neo4j)
