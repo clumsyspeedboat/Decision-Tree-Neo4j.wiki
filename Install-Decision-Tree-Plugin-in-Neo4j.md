@@ -20,4 +20,7 @@ The user then need to copy this file and paste it into the Neo4j plugins directo
 ![PluginFolder](https://user-images.githubusercontent.com/19682074/138155620-3b48087c-f32f-4875-8624-46216f3aa0a2.JPG)
 
 ## 4. Now the plugin is ready for the user to use
-The user can run the produces inside Neo4j
+The user can run the procedures inside Neo4j
+The user can find the list of procedure in this link:
+
+[List of procedure for DTP](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-Plugin---Procedure-Document)
