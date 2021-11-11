@@ -23,4 +23,4 @@ The user then need to copy this file and paste it into the Neo4j plugins directo
 The user can run the procedures inside Neo4j
 The user can find the list of procedure in this link:
 
-[List of procedure for DTP](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-Plugin---Procedure-Document)
+## [List of procedure for DTP](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-Plugin---Procedure-Document)
