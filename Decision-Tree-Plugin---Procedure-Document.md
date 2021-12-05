@@ -66,7 +66,7 @@ Procedure to create the _**Gini Index**_ DT based on the dataset from the CSV fi
 ```
 RETURN main.cvIG("target","numberOfFold")
 ```
-This procedure is used to display cross validation time for data from the graph database for InfoGain. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross validation.
+This procedure is used to display cross-validation time for data from the graph database for InfoGain. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross-validation.
 
 ### Procedure to display cross-validation from nodes for GainRatio.
 ```
@@ -81,39 +81,39 @@ RETURN main.cvGI("target","numberOfFold")
 This procedure is used to display cross-validation time for data from the graph database for GiniIndex. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross-validation.
 
 ## Procedures to display cross-validation from CSV files.
-### Procedure to display cross validation time for data from CSV file for Info Gain.
+### Procedure to display cross-validation time for data from CSV file for Info Gain.
 ```
 RETURN main.cvIGCsv("target","numberOfFold")
 ```
-This procedure is used to display cross validation time for data from the graph database for InfoGain. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross validation.
+This procedure is used to display cross-validation time for data from the graph database for InfoGain. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross-validation.
 
-### Procedure to display cross validation time for data from CSV file for GainRatio.
+### Procedure to display cross-validation time for data from CSV file for GainRatio.
 ```
 RETURN main.cvGRCsv("target","numberOfFold")
 ```
-This procedure is used to display cross validation time for data from the graph database for GainRatio. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross validation.
+This procedure is used to display cross-validation time for data from the graph database for GainRatio. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross-validation.
 
-### Procedure to display cross validation time for data from CSV file for Gini index.
+### Procedure to display cross-validation time for data from CSV file for Gini index.
 ```
 RETURN main.cvGICsv("target","numberOfFold")
 ```
-This procedure is used to display cross validation time for data from graph database for GiniIndex. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross validation.
+This procedure is used to display cross-validation time for data from the graph database for GiniIndex. "target" is the target attribute of the dataset. "numberOfFold" is how many folds of the cross-validation.
 
 ## Procedures to retrieve the confusion matrix of the decision tree.
 ### Procedures to retrieve the confusion matrix of the decision tree based on GainRatio.
 ```
-RETURN main.confmGR("path")
+RETURN main.confmGR("train_path", "test_path")
 ```
 This procedure retrieves the confusion matrix of decision tree based on GainRatio. "path" is the path of the csv file
 
 ### Procedures to retrieves the confusion matrix of decision tree based on GiniIndex.
 ```
-RETURN main.confmGI("path")
+RETURN main.confmGI("train_path", "test_path")
 ```
 This procedure retrieves the confusion matrix of decision tree based on GiniIndex. "path" is the path of the csv file
 
 ### Procedures to retrieves the confusion matrix of decision tree based on InformationGain.
 ```
-RETURN main.confmIG("path")
+RETURN main.confmIG("train_path", "test_path")
 ```
 This procedure retrieves the confusion matrix of decision tree based on InformationGain. "path" is the path of the csv file
