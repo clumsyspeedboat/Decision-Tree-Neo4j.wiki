@@ -5,9 +5,6 @@
 2. Run decision tree procedure - mention the class label (target attribute)
 
 ***
-# Decision Tree Plugin Procedures
-Here contains all the procedures and descriptions of DTP.
-
 ## Query data.
 ### Procedure to query training data.
 ```
