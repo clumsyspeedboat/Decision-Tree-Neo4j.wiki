@@ -31,4 +31,4 @@
 
 ## Decision Tree Plugin (DTP)
 * [Install Decision Tree Plugin in Neo4j](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Install-Decision-Tree-Plugin-in-Neo4j)
-* [Decision Tree Plugin Procedure Document](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j/wiki/Decision-Tree-Plugin---Procedure-Document)
+* [Decision Tree Plugin Procedure Document](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j/wiki/Decision-Tree-Plugin-:---Procedures)
