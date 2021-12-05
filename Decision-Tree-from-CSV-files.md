@@ -1,5 +1,3 @@
-![DTP_Methodology](https://user-images.githubusercontent.com/19682074/141226264-6815a517-2221-42a6-b393-44725b89afbc.PNG)
-
 # Steps :
 1. Run Decision Tree procedure - map two sets of CSV file paths for training and testing respectively
 
