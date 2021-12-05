@@ -1,3 +1,6 @@
+# Steps
+1. Run Decision Tree procedure - map two sets of nodes or CSV file paths for training and testing respectively
+
 ## Cross-Validation from nodes.
 ### Cross-validation from nodes for InfoGain.
 ```
