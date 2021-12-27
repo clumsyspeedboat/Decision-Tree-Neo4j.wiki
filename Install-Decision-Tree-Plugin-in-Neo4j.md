@@ -1,6 +1,6 @@
 This is an instruction on how to run decision tree plugin in Neo4j.
 
-## 1. Clone the repository
+## 1. Clone the [repository.](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j)
 The first step is to clone the repository.
 
 ![image](https://user-images.githubusercontent.com/19682074/138146136-04768530-e505-4d7f-b85f-68cc86b5fa6d.png)
