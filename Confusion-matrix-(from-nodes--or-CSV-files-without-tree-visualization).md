@@ -4,18 +4,18 @@
 
 ### Confusion matrix of decision tree based on Information Gain (without tree visualization) using Neo4j nodes.
 ```
-RETURN main.confmIG("TargetAttribute")
+RETURN main.confmIG("targetAttribute")
 ```
 This procedure retrieves the confusion matrix of the decision tree based on Information Gain from Neo4j nodes.
 ### Confusion matrix of decision tree based on Gini Index (without tree visualization) using Neo4j nodes.
 ```
-RETURN main.confmGI("TargetAttribute")
+RETURN main.confmGI("targetAttribute")
 ```
 This procedure retrieves the confusion matrix of the decision tree based on Gini Index from Neo4j nodes.
 
 ### Confusion matrix of decision tree based on Information Gain (without tree visualization) using Neo4j nodes.
 ```
-RETURN main.confmIG("TargetAttribute")
+RETURN main.confmIG("targetAttribute")
 ```
 This procedure retrieves the confusion matrix of the decision tree based on Information Gain from Neo4j nodes.
 
@@ -24,18 +24,18 @@ This procedure retrieves the confusion matrix of the decision tree based on Info
 
 ### Confusion matrix of the decision tree based on Gain Ratio (without tree visualization) using CSV file.
 ```
-RETURN main.confmGRcsv("training_file_path,testing_file_path","TargetAttribute")
+RETURN main.confmGRcsv("trainPath","testPath","targetAttribute")
 ```
 This procedure retrieves the confusion matrix of the decision tree based on Gain Ratio from CSV file paths.
 
 ### Confusion matrix of decision tree based on Gini Index (without tree visualization) using CSV file.
 ```
-RETURN main.confmGIcsv("training_file_path,testing_file_path","TargetAttribute")
+RETURN main.confmGIcsv("trainPath","testPath","targetAttribute")
 ```
 This procedure retrieves the confusion matrix of the decision tree based on Gini Index from CSV file paths.
 
 ### Confusion matrix of decision tree based on Information Gain (without tree visualization) using CSV file.
 ```
-RETURN main.confmIGcsv("training_file_path,testing_file_path","TargetAttribute")
+RETURN main.confmIGcsv("trainPath","testPath","targetAttribute")
 ```
 This procedure retrieves the confusion matrix of the decision tree based on Information Gain from CSV file paths.
