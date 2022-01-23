@@ -1,28 +1,9 @@
 ![DTP_Methodology](https://user-images.githubusercontent.com/19682074/141226264-6815a517-2221-42a6-b393-44725b89afbc.PNG)
 
 # Steps
-1. Query data - map training and testing data OR split 1 set of nodes into training and testing by defining ratio for training
+1. [Query data](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j/wiki/Query-nodes-from-Neo4j) - map training and testing data OR split 1 set of nodes into training and testing by defining ratio for training
 2. Run decision tree procedure - mention the class label (target attribute)
 
-***
-## Query data.
-### Procedure to query training data.
-```
-RETURN main.queryTrainData("node")
-```
-This procedure is used to query the training dataset from Neo4j and populate the global trainDataList in Java Code. "node" stand for the name of the node in Neo4j that the user would like to query.
-
-### Query testing data.
-```
-RETURN main.queryTestData("node")
-```
-This procedure is used to query the testing dataset from Neo4j and populate the global testDataList in Java Code. "note" stand for the name of the node in Neo4j that the user would like to query.
-
-### Query and auto split data.
-```
-RETURN main.queryAutoSplitData("node","train_ratio")
-```
-This procedure is used to query the nodes from the Neo4j graph database and split the data based on the training ratio given. "node" stand for the name of the node in Neo4j that the user would like to query. "train_ratio" is the ratio of the training dataset (example: 0.7)
 
 ## Create the decision tree based on nodes from the graph Database.
 ### Create the _**Information Gain**_ decision tree.
