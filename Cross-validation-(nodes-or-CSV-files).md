@@ -4,19 +4,19 @@
 
 ### Cross-validation from nodes for InfoGain.
 ```
-RETURN main.cvIG("class_label","number_of_folds")
+RETURN main.cvIG("TargetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for InfoGain. "class_label" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
 
 ### Cross-validation from nodes for GainRatio.
 ```
-RETURN main.cvGR("class_label","number_of_folds")
+RETURN main.cvGR("TargetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for GainRatio. "class_label" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
 
 ### Cross-validation from nodes for Gini index.
 ```
-RETURN main.cvGI("class_label","number_of_folds")
+RETURN main.cvGI("TargetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for GiniIndex. "class_label" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
 
@@ -25,18 +25,18 @@ This procedure is used to display cross-validation time for data from the graph 
 
 ### Cross-validation time for data from CSV file for Info Gain.
 ```
-RETURN main.cvIGcsv("class_label","number_of_folds")
+RETURN main.cvIGcsv("TargetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for InfoGain. "class_label" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
 
 ### Cross-validation time for data from CSV file for GainRatio.
 ```
-RETURN main.cvGRcsv("class_label","number_of_folds")
+RETURN main.cvGRcsv("TargetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for GainRatio. "class_label" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
 
 ### Cross-validation time for data from CSV file for Gini Index.
 ```
-RETURN main.cvGIcsv("class_label","number_of_folds")
+RETURN main.cvGIcsv("TargetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for GiniIndex. "class_label" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
