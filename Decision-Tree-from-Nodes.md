@@ -8,19 +8,19 @@
 ## Create the decision tree based on nodes from the graph Database.
 ### Create the _**Information Gain**_ decision tree.
 ```
-RETURN main.createTreeIG("TargetAttribute")
+RETURN main.createTreeIG("targetAttribute")
 ```
 Procedure to create the _**Information Gain**_ DT based on the dataset from the Graph Database. "class_label" is the target attribute. After running the procedure, it will create the DT in Neo4j and also display the prediction time, generate time, confusion matrix and accuracy.
 
 ### Create the _**Gini Index**_ decision tree.
 ```
-RETURN main.createTreeGI("TargetAttribute")
+RETURN main.createTreeGI("targetAttribute")
 ```
 Procedure to create the _**Gini Index**_ DT based on the dataset from the Graph Database. "class_label" is the target attribute. After running the procedure, it will create the DT in Neo4j and also display the prediction time, generate time, confusion matrix and accuracy.
 
 ### Create the _**Gain Ratio**_ decision tree.
 ```
-RETURN main.createTreeGR("TargetAttribute")
+RETURN main.createTreeGR("targetAttribute")
 ```
 Procedure to create the _**Gain Ratio**_ DT based on the dataset from the Graph Database. "class_label" is the target attribute. After running the procedure, it will create the DT in Neo4j and also display the prediction time, generate time, confusion matrix and accuracy.
 
