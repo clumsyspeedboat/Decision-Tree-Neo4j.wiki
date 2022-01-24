@@ -1,5 +1,5 @@
-# Steps of creating Confusion matrix from nodes.
-1. Query the nodes data in Neo4j
+# Steps
+1. [Query data](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j/wiki/Query-nodes-from-Neo4j) - map training and testing data OR split 1 set of nodes into training and testing by defining ratio for training
 2. Run the confusion matrix procedure.
 
 ### Confusion matrix of decision tree based on Information Gain (without tree visualization) using Neo4j nodes.
