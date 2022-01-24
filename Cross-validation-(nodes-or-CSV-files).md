@@ -31,12 +31,12 @@ This procedure is used to display cross-validation time for data from the graph 
 
 ### Cross-validation time for data from CSV file for GainRatio.
 ```
-RETURN main.cvGRcsv("csvPath","targetAttribute","number_of_folds")
+RETURN main.cvGRCsv("csvPath","targetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for GainRatio. "targetAttribute" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
 
 ### Cross-validation time for data from CSV file for Gini Index.
 ```
-RETURN main.cvGIcsv("csvPath","targetAttribute","number_of_folds")
+RETURN main.cvGICsv("csvPath","targetAttribute","number_of_folds")
 ```
 This procedure is used to display cross-validation time for data from the graph database for GiniIndex. "targetAttribute" is the target attribute of the dataset. "number_of_folds" defines the number of folds for the cross-validation.
