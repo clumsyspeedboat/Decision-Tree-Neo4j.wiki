@@ -1,5 +1,5 @@
 ## [R code](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j/blob/main/Dataset%201%20-%20Heart%20Failure%20Prediction/Decision%20Tree%20Codes/Gini_infoGain_gainRatio.R)
-## [Python code](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j/blob/main/Dataset%201%20-%20Heart%20Failure%20Prediction/Decision%20Tree%20Codes/Gini_infoGain.ipynb)
+## [Python code](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j/blob/main/Dataset%201%20-%20Heart%20Failure%20Prediction/Decision%20Tree%20Codes/cross_validation_mcc.ipynb)
 ### [Data Analysis Results](https://github.com/clumsyspeedboat/Graph-Database-Learning-Algorithms-Neo4j-/wiki/Data-Analysis-:-Heart-Failure-Prediction)
 
 ***
