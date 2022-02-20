@@ -12,15 +12,27 @@ RETURN main.createTreeIG("targetAttribute","prune","max_depth")
 ```
 Procedure to create the _**Information Gain**_ DT based on the dataset from the Graph Database. "class_label" is the target attribute. After running the procedure, it will create the DT in Neo4j and also display the prediction time, generate time, confusion matrix and accuracy.
 
+"prune": "True" if you want to prune the tree and "False" otherwise.
+
+"max_depth": "depth level" when you want to prune and "0" otherwise. For example "3" for a depth level of 3.
+
 ### Create the _**Gini Index**_ decision tree.
 ```
 RETURN main.createTreeGI("targetAttribute","prune","max_depth")
 ```
 Procedure to create the _**Gini Index**_ DT based on the dataset from the Graph Database. "class_label" is the target attribute. After running the procedure, it will create the DT in Neo4j and also display the prediction time, generate time, confusion matrix and accuracy.
 
+"prune": "True" if you want to prune the tree and "False" otherwise.
+
+"max_depth": "depth level" when you want to prune and "0" otherwise. For example "3" for a depth level of 3.
+
 ### Create the _**Gain Ratio**_ decision tree.
 ```
 RETURN main.createTreeGR("targetAttribute","prune","max_depth")
 ```
 Procedure to create the _**Gain Ratio**_ DT based on the dataset from the Graph Database. "class_label" is the target attribute. After running the procedure, it will create the DT in Neo4j and also display the prediction time, generate time, confusion matrix and accuracy.
+
+"prune": "True" if you want to prune the tree and "False" otherwise.
+
+"max_depth": "depth level" when you want to prune and "0" otherwise. For example "3" for a depth level of 3.
 
